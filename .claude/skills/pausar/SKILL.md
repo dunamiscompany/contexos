@@ -229,7 +229,7 @@ depende de já existir repositório dele (`git remote -v`, como na tabela do `/s
 
 | `git remote -v` mostra | A linha |
 |---|---|
-| `origin` dele (endereço que não é `vertsystems/contexos`) | "Tem 4 arquivos mudados sem salvar no GitHub. Quer que eu rode o `/salvar` antes de você sair?" |
+| `origin` dele (endereço que não é `dunamiscompany/contexos` nem o antigo `vertsystems/contexos`) | "Tem 4 arquivos mudados sem salvar no GitHub. Quer que eu rode o `/salvar` antes de você sair?" |
 | Só `contexos`, ou `origin` ainda apontando pro produto | "Tem 4 arquivos mudados e ainda não existe repositório seu. O `/salvar` cria um na primeira vez, leva uns dois minutos. Quer fazer agora ou na volta?" |
 
 Sim: rodar o `/salvar` (que faz a checagem de segredo e o commit) e só então encerrar. Não,
