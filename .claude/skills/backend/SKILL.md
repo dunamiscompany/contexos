@@ -1,13 +1,9 @@
 ---
 name: backend
 description: >
-  Constrói e conserta o lado servidor de um sistema: API, banco de dados, login e permissão,
-  desempenho, teste, publicação e monitoramento. Escolhe a stack, desenha as tabelas e as rotas,
-  fecha as brechas conhecidas e mede antes de otimizar.
-  Use quando o usuário disser "faz uma API", "monta o backend", "cria o servidor",
-  "conecta com o banco", "cria as tabelas", "fazer o login do sistema", "quem pode ver o quê",
-  "a consulta está lenta", "o sistema caiu", "deu erro em produção", "como eu publico isso",
-  ou /backend.
+  Constrói e conserta o servidor: API, banco, login, permissão, publicação, erro
+  em produção. Use quando disser "faz uma API", "o sistema caiu", "a consulta tá
+  lenta".
 ---
 
 # /backend — Servidor, API e banco

@@ -1,10 +1,9 @@
 ---
 name: angulos
 description: >
-  Pega um tema e devolve 10 tratamentos diferentes pra ele (contrarian, erro comum, mito, número,
-  caso real, comparação, bastidor, previsão...), cada um com hook escrito e o motivo de funcionar
-  pra esse público. Use quando o usuário disser "que ângulo usar", "como abordar esse tema",
-  "meus posts estão todos iguais", "preciso de um hook", "outra forma de falar disso", ou /angulos.
+  Dez ângulos diferentes pro mesmo tema, cada um com gancho escrito. Use quando
+  disser "meus posts estão todos iguais", "como abordar esse tema", "preciso de
+  um hook".
 ---
 
 # /angulos — Dez tratamentos pro mesmo tema

@@ -1,11 +1,9 @@
 ---
 name: conversao
 description: >
-  Audita uma página, formulário ou perfil e diz o que está impedindo o visitante de virar cliente —
-  proposta de valor, headline, CTA, hierarquia, prova, objeção e atrito. Devolve correções priorizadas.
-  Use quando o usuário disser "minha página não converte", "entra gente e ninguém compra",
-  "melhorar conversão", "audita meu site", "o formulário ninguém preenche", "olha meu perfil do
-  Instagram", ou /conversao. Pra criar a página, veja /landing.
+  Audita página, formulário ou perfil e diz o que impede o visitante de comprar.
+  Use quando disser "minha página não converte", "entra gente e ninguém compra".
+  Criar página é /landing.
 ---
 
 # /conversao — Por que não estão comprando

@@ -1,20 +1,9 @@
 ---
 name: escopo
 description: >
-  Diz o que exatamente vai ser construído, em que ordem, quanto custa todo mês e quem mantém
-  depois. Corta o pedido até a fatia mínima que já resolve o problema, separa o problema da
-  solução que o dono já trouxe pronta, decide entre site e aplicativo pela lista de recursos do
-  aparelho, e fecha a tabela de custo conferida por comando. Prazo não vira promessa: vira teto,
-  e a pergunta passa a ser o que cabe dentro dele.
-  Use quando o usuário disser "quero um sistema pra controlar meus pedidos", "quero um app pro
-  meu delivery", "quanto custa fazer esse sistema", "vale a pena fazer isso", "é melhor site ou
-  aplicativo", "dá pra fazer sozinho ou preciso contratar alguém", "esse projeto não acaba
-  nunca", "toda semana o cliente pede uma coisa nova", "pediram um dashboard pra mim", "recebi
-  um orçamento de desenvolvedor, o que eu confiro nele", ou /escopo.
-  Fronteira com as vizinhas: preço do serviço que você vende é /preco; documento comercial pra
-  mandar pro cliente é /proposta; site de uma página pra anúncio é /landing; abrir pasta de
-  trabalho é /novo-projeto; escrever o código depois de aprovado é /backend; decidir o que vem
-  depois, com o sistema no ar e o uso medido, é /evoluir.
+  Diz o que construir num sistema, em que ordem e quanto custa por mês, cortando
+  até o mínimo que resolve. Use quando disser "quero um app", "quanto custa
+  fazer esse sistema".
 ---
 
 # /escopo — O que construir, quanto custa, e se vale

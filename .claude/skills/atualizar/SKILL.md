@@ -1,10 +1,9 @@
 ---
 name: atualizar
 description: >
-  Varre o projeto e atualiza os arquivos de contexto (`_memoria/empresa.md`, `preferencias.md`,
-  `estrategia.md`, `CLAUDE.md`, `identidade/design-guide.md`) que ficaram desatualizados em relação
-  ao estado real do workspace. Use quando o usuário disser "atualiza", "/atualizar", "varre o
-  projeto", ou pedir uma reconciliação geral.
+  Reconcilia a memória do negócio e o CLAUDE.md com o que mudou no workspace.
+  Use quando disser "atualiza a memória", "varre o projeto". Versão nova do
+  sistema é /atualizar-sistema.
 ---
 
 # /atualizar — Varredura e atualização de contexto

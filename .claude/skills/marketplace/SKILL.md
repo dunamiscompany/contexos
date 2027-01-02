@@ -1,17 +1,9 @@
 ---
 name: marketplace
 description: >
-  Monta o anúncio de um produto pra Mercado Livre ou Shopee e devolve o arquivo pronto pra
-  colar no cadastro: título na régua da casa (60 caracteres no Mercado Livre, termo mais
-  buscado na frente na Shopee), ficha técnica, descrição que responde a dúvida do comprador
-  e o checklist de chat, envio e devolução. O que o dono não informou fica marcado pendente,
-  nunca deduzido da foto, e o script confere por comando só o que é regra fixa: tamanho de
-  título, atributo obrigatório vazio e palavra que o guia de violação proíbe.
-  Use quando o usuário disser "quero vender esse produto no Mercado Livre", "como eu anuncio
-  isso na Shopee", "que título eu ponho no anúncio", "meu anúncio foi derrubado e não sei por
-  quê", "monta o anúncio com essa foto", "o que escrever na descrição do produto", "meu
-  anúncio não aparece na busca", "tenho o mesmo produto nas duas plataformas", "o pessoal
-  pergunta sempre a mesma coisa no chat", ou /marketplace.
+  Anúncio pra Mercado Livre ou Shopee: título na régua, ficha técnica, descrição
+  e checklist de envio. Use quando disser "vender no Mercado Livre", "anunciar
+  na Shopee".
 ---
 
 # /marketplace — O anúncio na régua da casa

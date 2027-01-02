@@ -1,15 +1,9 @@
 ---
 name: blindar
 description: >
-  Confere se o banco de um sistema está aberto e se alguma chave secreta foi parar no navegador:
-  lê as migrations (tabela sem RLS, política que libera tudo, escrita sem WITH CHECK, função
-  SECURITY DEFINER), varre o bundle e os source maps atrás de service_role e token, e, se o app
-  está no ar, prova com a chave pública o que um estranho consegue ler e gravar. Sai um laudo com
-  comando e resposta, a migration de correção pronta e o diff do que muda.
-  Use quando o usuário disser "meu banco tá aberto?", "qualquer um consegue ver os dados dos meus
-  clientes?", "o Supabase avisou que falta RLS", "a chave do banco tá no site?", "fiz o app com IA e
-  quero saber se é seguro", "tem como alguém apagar minha tabela?", "vazou uma chave, e agora",
-  "o Security Advisor tá vermelho", "blinda meu sistema antes de eu divulgar", ou /blindar.
+  Confere se o banco está aberto (RLS do Supabase) e se vazou chave no site,
+  provando com a chave pública. Use quando disser "meu banco tá aberto?", "vazou
+  uma chave".
 ---
 
 # /blindar — Banco aberto e chave exposta

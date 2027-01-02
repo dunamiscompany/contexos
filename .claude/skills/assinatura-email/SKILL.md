@@ -1,15 +1,9 @@
 ---
 name: assinatura-email
 description: >
-  Monta a assinatura de e-mail de uma pessoa ou da equipe inteira: HTML em tabela com CSS
-  inline, logo hospedado, telefone e WhatsApp clicáveis com mensagem pronta, link do site
-  rastreável. Entrega também a versão em texto puro e o passo a passo de instalação no
-  Gmail, no Outlook e no Apple Mail, com peso, largura e links conferidos por comando.
-  Use quando o usuário disser "minha assinatura quebra no Outlook", "quero uma assinatura
-  de e-mail", "o logo da assinatura não aparece", "assinatura profissional", "a mesma
-  assinatura pra equipe toda", "como ponho meu WhatsApp no rodapé do e-mail", "entrou
-  gente nova e precisa de assinatura", "minha assinatura aparece gigante pro cliente",
-  "assinatura com o logo da empresa", ou /assinatura-email.
+  Assinatura de e-mail em HTML que não quebra no Outlook, pra uma pessoa ou a
+  equipe. Use quando disser "assinatura de e-mail", "o logo da assinatura não
+  aparece".
 ---
 
 # /assinatura-email — Assinatura que não quebra

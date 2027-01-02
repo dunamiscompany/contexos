@@ -1,15 +1,9 @@
 ---
 name: curso
 description: >
-  Estrutura um curso, treinamento, mentoria ou workshop a partir do que o usuário sabe fazer:
-  promessa (uma transformação, não um tema), pra quem e com que pré-requisito, módulos com o
-  resultado de cada um, roteiro de cada aula em cinco blocos, material de apoio, formato de
-  entrega e duração somada por comando. Inclui o teste "isso é curso ou é e-book" antes de
-  gravar qualquer coisa. Preço vai pro /preco e a venda pro /lancamento.
-  Use quando o usuário disser "quero fazer um curso", "vou dar um treinamento", "quero
-  ensinar o que eu faço", "as pessoas vivem me perguntando como eu faço", "quero montar uma
-  mentoria", "como organizo as aulas", "vou vender um curso online", "montar um treinamento
-  pra minha equipe", "quero gravar aulas", "o que eu sei dá um curso?", ou /curso.
+  Estrutura curso, mentoria ou workshop: promessa, módulos, roteiro de cada aula
+  e duração somada. Use quando disser "quero fazer um curso", "vou dar um
+  treinamento".
 ---
 
 # /curso — Transformar o que você sabe em curso

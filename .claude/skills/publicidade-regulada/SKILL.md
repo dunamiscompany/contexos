@@ -7,16 +7,9 @@ fontes: >
   vigência e fonte em templates/juridico/lexico-publicidade.json e
   templates/juridico/publicidade-regulada.md.
 description: >
-  Confere post, anúncio, bio ou landing de profissão regulada (advogado, médico, dentista,
-  psicólogo, corretor de imóveis) contra a regra do conselho e a política de anúncios da Meta,
-  e devolve o laudo por regra violada, com artigo, data de vigência e fonte, mais a peça
-  reescrita mantendo a mensagem. O que texto não pega (antes e depois, selfie com paciente,
-  equipamento na foto, segmentação de idade) entra por checklist declarado.
-  Use quando o usuário disser "posso postar isso?", "esse anúncio vai ser reprovado?",
-  "pode falar de preço na odontologia?", "advogado pode dizer que ganhou a causa?",
-  "meu anúncio foi reprovado pela Meta", "dentista pode postar antes e depois?",
-  "isso dá processo no conselho?", "confere se a bio tá dentro da regra do CRM",
-  "recebi notificação do conselho por um post", ou /publicidade-regulada.
+  Confere peça de advogado, médico, dentista, psicólogo ou corretor contra o
+  conselho e a Meta. Use quando disser "posso postar isso?", "dentista pode
+  postar antes e depois?".
 ---
 
 # /publicidade-regulada — O que o conselho deixa dizer

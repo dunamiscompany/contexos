@@ -1,18 +1,9 @@
 ---
 name: revisar-codigo
 description: >
-  Audita um sistema que já existe, escrito por você, por um freelancer ou por IA, e diz o que está
-  errado em ordem de custo, com sintoma observável e conserto. Mede primeiro por comando (segredo no
-  repositório, dependência com falha conhecida, teste que passa, consulta que varre a tabela), faz o
-  inventário do que tem dentro quando ninguém explica, e responde consertar ou refazer com a conta
-  dos dois lados em vez de opinião.
-  Use quando o usuário disser "revisa esse código pra mim", "o desenvolvedor entregou, confere se tá
-  certo", "revisa o que a IA escreveu", "o programador sumiu e ficou isso aqui", "recebi esse sistema
-  e não sei o que tem dentro", "vale a pena refazer do zero ou consertar", "tá cheio de gambiarra",
-  "por que quando eu mexo aqui quebra lá", "estão me cobrando manutenção todo mês, precisa mesmo",
-  ou /revisar-codigo.
-  Para erro acontecendo agora ("deu erro em produção", "o sistema caiu", "a consulta está lenta"),
-  continua sendo /backend.
+  Audita um sistema que já existe: o que está errado em ordem de custo, e se
+  conserta ou refaz. Use quando disser "revisa esse código", "o programador
+  sumiu". Erro agora é /backend.
 ---
 
 # /revisar-codigo — Auditoria de sistema que já existe

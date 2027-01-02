@@ -1,10 +1,9 @@
 ---
 name: email-profissional
 description: >
-  Rascunha um email profissional a partir de um contexto livre.
-  Calibra o tom ao destinatário e ao objetivo do email.
-  Use quando o usuário disser "escreve um email pra", "preciso mandar um email sobre",
-  "como eu respondo isso", "faz um email pra [cliente/pessoa]".
+  Rascunha um e-mail avulso no tom certo pro destinatário. Use quando disser
+  "escreve um e-mail pra", "como eu respondo isso", "preciso mandar um e-mail
+  sobre".
 ---
 
 # /email-profissional — Rascunho de Email

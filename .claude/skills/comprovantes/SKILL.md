@@ -1,16 +1,9 @@
 ---
 name: comprovantes
 description: >
-  Organiza a pasta bagunçada de nota fiscal, comprovante de Pix, boleto e recibo: o assistente
-  abre cada arquivo e preenche um manifesto, o comando confere, copia com nome padronizado pra
-  financeiro/comprovantes/AAAA/MM/categoria/, soma por categoria nas mesmas categorias do caixa
-  e escreve o CSV que o contador abre. O que faltou dado vai pra revisar/, nada é movido e todo
-  lote tem log pra desfazer.
-  Use quando o usuário disser "me manda as notas do mês", "o contador pediu os comprovantes",
-  "organiza essa pasta de notas", "tá tudo bagunçado, não acho nota nenhuma", "preciso separar
-  as notas de setembro", "tenho um monte de foto de recibo no celular", "quanto eu gastei com
-  fornecedor esse mês", "não sei se essa nota eu já lancei", "renomeia esses comprovantes",
-  "guardar nota fiscal por quanto tempo", ou /comprovantes.
+  Organiza notas, Pix, boletos e recibos por mês e categoria, com o CSV pro
+  contador. Use quando disser "o contador pediu os comprovantes", "organiza essa
+  pasta de notas".
 ---
 
 # /comprovantes — A pasta de notas que o contador abre sem reclamar

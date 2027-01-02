@@ -1,17 +1,9 @@
 ---
 name: briefing-reuniao
 description: >
-  Monta a página que se lê antes de falar com um cliente que já tem histórico no
-  workspace (reunião, call, WhatsApp ou visita): o que você prometeu e ainda não
-  entregou, o que ele deve, o que ele espera ouvir hoje, o que não repetir, três
-  perguntas e a meta da conversa. O script cruza a última ata, o pipeline, a ficha
-  da pessoa, proposta, contrato e cobrança, e calcula dias sem contato, pendências
-  vencidas e valor em jogo.
-  Use quando o usuário disser "vou falar com o fulano daqui a pouco", "tenho reunião
-  com a Acme mais tarde", "o cliente me ligou, me prepara", "vou visitar a padaria
-  amanhã", "o que eu prometi pra ele mesmo", "me lembra onde a gente parou com esse
-  cliente", "tenho call com o cliente, o que eu não posso esquecer", "vou responder
-  ele no WhatsApp, o que tá pendente", "briefing pra reunião", ou /briefing-reuniao.
+  Preparo antes de falar com um cliente: o que você prometeu, o que ele deve, o
+  que perguntar. Use quando disser "tenho reunião com o fulano", "onde a gente
+  parou com ele".
 ---
 
 # /briefing-reuniao — Antes de falar com ele

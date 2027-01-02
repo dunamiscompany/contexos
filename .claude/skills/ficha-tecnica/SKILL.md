@@ -1,15 +1,9 @@
 ---
 name: ficha-tecnica
 description: >
-  Monta a ficha técnica de cada receita ou produto a partir dos insumos (quantidade, unidade,
-  fator de correção) e do preço de compra: custo por porção com embalagem e perda, CMV, preço
-  pela fórmula custo ÷ (1 − despesas − lucro) e o ranking do cardápio, do que dá lucro ao que
-  dá prejuízo. Sai em planilha com fórmula viva e recalcula o cardápio inteiro quando um
-  insumo sobe. Toda conta é feita por script, nunca de cabeça.
-  Use quando o usuário disser "quanto custa meu bolo", "quanto cobrar pela marmita", "ficha
-  técnica", "o ovo subiu, e agora", "qual produto dá mais lucro", "meu cardápio tá dando
-  prejuízo", "quanto custa uma fatia", "quanto custa fazer o brigadeiro", "preciso reajustar o
-  cardápio", "custo por porção", ou /ficha-tecnica.
+  Ficha técnica de receita: custo por porção, CMV, preço e ranking do cardápio
+  em planilha viva. Use quando disser "quanto custa meu bolo", "o ovo subiu",
+  "ficha técnica".
 ---
 
 # /ficha-tecnica — Quanto custa cada porção

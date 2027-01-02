@@ -1,15 +1,9 @@
 ---
 name: carrossel
 description: >
-  Cria carrosséis e posts visuais pra Instagram, TikTok, LinkedIn com a identidade visual da marca.
-  Gera HTML estilizado + renderiza em PNG 1080x1350 com o Chrome da máquina, sem instalar nada, e confere
-  cada slide (tamanho, texto estourando, fonte que não carregou), com legenda pronta no final.
-  Suporta carrossel texto puro, carrossel com foto de IA (OpenAI ou Gemini, com a conta do próprio
-  usuário) e post único.
-  Entrega os arquivos prontos (PNGs numerados, legenda e um como-postar.md) pro usuário
-  publicar ou programar onde quiser, não publica nada por conta própria.
-  Use quando o usuário pedir "carrossel", "post", "conteúdo pro instagram", "criar imagem",
-  "gerar foto", "post educativo", ou /carrossel.
+  Carrossel e post pra Instagram, TikTok e LinkedIn com a marca, em PNG
+  conferido e legenda. Use quando disser "carrossel", "post", "conteúdo pro
+  Instagram", "gerar foto".
 ---
 
 # /carrossel — Carrossel e posts visuais

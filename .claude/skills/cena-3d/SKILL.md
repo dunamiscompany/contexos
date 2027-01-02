@@ -1,13 +1,9 @@
 ---
 name: cena-3d
 description: >
-  Põe o produto em 3D na página com three.js: garrafa, pote, lata, frasco, copo ou vaso
-  modelados na hora, ou o arquivo .glb do cliente, girando com a rolagem e com o dedo, com
-  imagem de reserva, pausa fora da tela e versão fixa conferida por hash. Diz também quando o
-  3D não entra (enfeite, produto artesanal, serviço) e confere tudo por comando.
-  Use quando o usuário disser "quero o produto em 3D no site", "dá pra girar o produto na
-  página?", "coloca um 3D na landing", "three.js", "modelo 3D na página", "visualizador 3D",
-  "tenho o arquivo glb do produto", "quero um efeito 3D", ou /cena-3d.
+  Produto em 3D na página com three.js, girando com a rolagem e o dedo, com
+  reserva e conferência. Use quando disser "produto em 3D no site", "three.js",
+  "arquivo glb".
 ---
 
 # /cena-3d — O produto em 3D, sem cara de demonstração

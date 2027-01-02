@@ -1,15 +1,9 @@
 ---
 name: publicar-video
 description: >
-  Monta o pacote de publicação de um vídeo longo do YouTube a partir do vídeo pronto e da
-  transcrição com marcação de tempo: três títulos que sobrevivem à truncagem, descrição com
-  as duas primeiras linhas vendendo antes do "mostrar mais", capítulos que o YouTube aceita,
-  tags dentro do limite do campo e comentário fixado com uma chamada só. Entrega copiar e
-  colar, e confere cada limite por comando antes de você abrir o Studio.
-  Use quando o usuário disser "vou subir esse vídeo no YouTube", "já gravei, falta postar",
-  "o que eu escrevo na descrição do vídeo", "me ajuda com o título do vídeo", "como faço os
-  capítulos", "preciso dos timestamps", "monta a descrição pro YouTube", "vou postar a aula
-  gravada", "que tags eu coloco", ou /publicar-video.
+  Pacote pra subir no YouTube: títulos, descrição, capítulos, tags e comentário
+  fixado, conferidos. Use quando disser "vou subir esse vídeo", "descrição do
+  vídeo", "capítulos".
 ---
 
 # /publicar-video — O pacote de upload do vídeo longo

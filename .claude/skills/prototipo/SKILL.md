@@ -1,16 +1,9 @@
 ---
 name: prototipo
 description: >
-  Responde uma dúvida de produto antes de escrever código: monta um HTML único pra mandar
-  pro cliente, pro sócio ou pra quem vai usar, com três perguntas pra fazer enquanto a pessoa
-  clica, e registra a decisão num arquivo antes de jogar o protótipo fora. Dois ramos: fluxo
-  clicável, quando a dúvida é se a pessoa entende o caminho; versões da mesma tela, de 3 a 5,
-  quando a dúvida é qual layout ela entende. O desenho é conferido por comando antes de virar HTML.
-  Use quando o usuário disser "o cliente entende esse fluxo?", "qual dessas telas é melhor",
-  "quero ver funcionando antes de mandar fazer", "faz uma maquete pra eu mostrar pro meu sócio",
-  "como eu sei se essa tela faz sentido", "não sei se o fluxo de pedido tá claro", "quero testar
-  a ideia antes de gastar", "desenha três versões dessa tela", "meu cliente não entende o que eu
-  expliquei", "dá pra clicar pra ver se funciona", ou /prototipo.
+  Protótipo em HTML pra tirar dúvida de produto antes do código: fluxo clicável
+  ou versões de tela. Use quando disser "o cliente entende esse fluxo?", "qual
+  dessas telas é melhor".
 ---
 
 # /prototipo — Clicar antes de construir

@@ -1,11 +1,9 @@
 ---
 name: oferta
 description: >
-  Desenha ou conserta a oferta do negócio: o que exatamente está sendo vendido, com bônus, garantia,
-  motivo pra ser agora, nome e forma de pagamento. Usa a equação de valor e mapeamento de obstáculos.
-  Use quando o usuário disser "minha oferta", "o que eu vendo", "ninguém compra", "pedem orçamento e
-  não fecham", "tá caro", "como empacotar meu serviço", "montar um combo", "quero vender mais caro",
-  ou /oferta. Pra chegar no valor em reais, veja /preco.
+  Desenha ou conserta o que se vende: entrega, bônus, garantia, urgência e
+  pagamento. Use quando disser "ninguém compra", "pedem orçamento e não fecham".
+  Valor em reais é /preco.
 ---
 
 # /oferta — O que você vende, e por que compram

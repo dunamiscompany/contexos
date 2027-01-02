@@ -1,12 +1,9 @@
 ---
 name: anuncio-google
 description: >
-  Cria estrutura completa de campanha do Google Ads a partir de um briefing ou da pesquisa SEO.
-  Gera CSV pronto pra importar no Google Ads Editor com campanhas Search organizadas por cluster
-  de palavras-chave, grupos de anúncios, RSAs (Responsive Search Ads), extensões e palavras-chave
-  negativas. Lê o briefing de _memoria/empresa.md e da pesquisa SEO se existir.
-  Use quando o usuário pedir "criar campanha google ads", "anúncio google", "google ads",
-  "csv pro google ads", ou /anuncio-google.
+  Campanha de busca do Google Ads em CSV pro Editor: grupos, anúncios, extensões
+  e negativas. Use quando disser "anúncio no Google", "google ads". Instagram é
+  /anuncio-meta.
 
 
 ---

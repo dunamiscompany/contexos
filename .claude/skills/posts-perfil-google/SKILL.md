@@ -1,16 +1,9 @@
 ---
 name: posts-perfil-google
 description: >
-  Escreve o mês de posts do Perfil da Empresa no Google (o que aparece no Maps e na busca
-  "perto de mim"): de 4 a 8 posts nos três tipos (novidade, oferta com data, evento), as
-  perguntas e respostas pra semear a seção do perfil, a foto de cada semana e os três
-  números do mês no rodapé. Cada post passa por um script que confere o que o Google reprova:
-  gancho de até 80 caracteres, corpo de até 1.500, oferta com início e fim no futuro, botão
-  da lista fechada, sem telefone nem link no corpo.
-  Use quando o usuário disser "post pro Google Meu Negócio", "postar no perfil do Google",
-  "atualizar meu Google", "promoção no Google Maps", "meu perfil do Google tá parado",
-  "o que eu coloco no Google esse mês", "aviso de feriado no Google", "post no GMB",
-  "perguntas e respostas do Google", ou /posts-perfil-google.
+  Posts do mês pro Perfil da Empresa no Google (Maps), conferidos contra o que o
+  Google reprova. Use quando disser "post pro Google Meu Negócio", "meu perfil
+  do Google tá parado".
 ---
 
 # /posts-perfil-google — O mês do Perfil no Google

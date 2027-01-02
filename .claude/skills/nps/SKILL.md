@@ -1,15 +1,9 @@
 ---
 name: nps
 description: >
-  Mede satisfação de cliente com uma pergunta só (nota de 0 a 10 mais o "por quê"), mandada no
-  WhatsApp sete dias depois da entrega. Calcula o NPS por comando, promotores menos detratores,
-  com a margem de erro da amostra ao lado, cruza por serviço e por mês, agrupa os comentários em
-  temas com citação literal e entrega a triagem: quem vai pro pedido de depoimento e quem precisa
-  de recuperação antes de virar uma estrela pública.
-  Use quando o usuário disser "quero saber se os clientes estão satisfeitos", "como eu meço
-  satisfação", "o que meus clientes acham de mim", "calcula meu NPS", "tenho as notas dos
-  clientes aqui", "fiz uma pesquisa e não sei ler o resultado", "como eu pergunto se o cliente
-  gostou", "qual a nota média dos meus clientes", "quem tá insatisfeito", ou /nps.
+  Mede satisfação com uma pergunta, calcula o NPS com margem de erro e separa
+  quem pedir depoimento. Use quando disser "os clientes estão satisfeitos?",
+  "calcula meu NPS".
 ---
 
 # /nps — A pergunta única de satisfação

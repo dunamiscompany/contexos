@@ -1,11 +1,9 @@
 ---
 name: revisar
 description: >
-  Editor crítico de texto: corta gordura, elimina clichê de IA, confere o tom contra as preferências
-  da marca, marca afirmação sem fonte e mede legibilidade. Devolve a versão revisada e o que mudou.
-  Use quando o usuário pedir "revisa esse texto", "melhora isso", "ficou com cara de IA", "tá muito
-  longo", "corta o excesso", "isso soa como eu?", ou /revisar. Também rodar antes de entregar
-  qualquer texto longo produzido por outra skill.
+  Editor de texto: corta gordura e clichê de IA, confere o tom e marca afirmação
+  sem fonte. Use quando disser "revisa esse texto", "melhora isso", "tá muito
+  longo".
 ---
 
 # /revisar — Editor crítico

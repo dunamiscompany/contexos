@@ -1,12 +1,9 @@
 ---
 name: humanizar
 description: >
-  Reescreve texto que saiu com cara de máquina: mede os sinais por comando (ritmo, frases
-  curtas, clichê, travessão), levanta o que só o usuário sabe e devolve o texto com voz,
-  sem inventar fato. Também diz o que fazer quando a cara de IA está na peça visual.
-  Use quando o usuário disser "tá com cara de IA", "parece ChatGPT", "parece robô",
-  "humaniza esse texto", "deixa mais natural", "deixa com a minha voz", "isso não parece
-  escrito por mim", "tá muito formal", "humanizer", ou /humanizar.
+  Reescreve texto com cara de IA medindo os sinais por comando, sem inventar
+  fato. Use quando disser "tá com cara de IA", "parece robô", "deixa com a minha
+  voz".
 ---
 
 # /humanizar — Tirar a cara de máquina

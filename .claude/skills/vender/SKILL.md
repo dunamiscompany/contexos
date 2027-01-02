@@ -1,11 +1,9 @@
 ---
 name: vender
 description: >
-  Prepara e conduz a conversa de venda: roteiro de perguntas que fazem o cliente perceber o tamanho
-  do problema, tratamento de objeção e fechamento com próximo passo. Serve pra reunião, ligação,
-  WhatsApp e balcão. Use quando o usuário disser "conversa de venda", "reunião com cliente",
-  "como abordar", "o cliente enrola", "me pedem orçamento e desaparecem", "tratar objeção",
-  "não sei fechar", "follow-up", ou /vender.
+  Prepara a conversa de venda: perguntas que mostram o problema, objeção e
+  fechamento. Use quando disser "reunião com cliente", "não sei fechar", "o
+  cliente enrola", "tratar objeção".
 ---
 
 # /vender — A conversa que fecha

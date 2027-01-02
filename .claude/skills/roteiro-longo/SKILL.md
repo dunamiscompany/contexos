@@ -1,16 +1,9 @@
 ---
 name: roteiro-longo
 description: >
-  Escreve o roteiro de um vídeo de 6 a 20 minutos em blocos com timecode calculado: gancho de
-  30 segundos que paga a promessa do título, entrega antecipada, loop aberto antes de cada
-  bloco, o que aparece na tela em cada trecho e a chamada no ponto em que ainda tem gente
-  ouvindo. A duração sai do comando, pelo seu ritmo de fala, e o checklist de retenção é
-  medido em vez de decorado.
-  Use quando o usuário disser "preciso de um roteiro pro YouTube", "vou gravar um vídeo de
-  quinze minutos", "como eu estruturo um vídeo longo", "meu vídeo perde as pessoas no meio",
-  "escreve o roteiro dessa aula", "não sei quanto tempo dá o que eu escrevi", "roteiro de
-  vídeo longo", "vou gravar uma aula e não sei a ordem", "onde eu coloco a chamada no vídeo",
-  ou /roteiro-longo.
+  Roteiro de vídeo de 6 a 20 minutos em blocos com timecode calculado e gancho
+  de 30 s. Use quando disser "roteiro pro YouTube", "vídeo longo", "meu vídeo
+  perde as pessoas no meio".
 ---
 
 # /roteiro-longo — O vídeo de 6 a 20 minutos

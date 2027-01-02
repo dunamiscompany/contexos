@@ -1,13 +1,9 @@
 ---
 name: pos-venda
 description: >
-  Cuida do que vem depois do "fechou": mensagem de boas-vindas e alinhamento de expectativa,
-  acompanhamento durante a entrega, pedido de depoimento na hora certa, reativação de cliente
-  parado e recuperação de orçamento que ficou sem resposta. Gera as mensagens prontas e a lista
-  de quem contatar, na ordem.
-  Use quando o usuário disser "o cliente fechou, e agora", "como peço depoimento",
-  "cliente sumiu", "orçamento sem resposta", "quero trazer cliente antigo de volta",
-  "pós-venda", "como fidelizo", "mandar follow-up", ou /pos-venda.
+  Depois do "fechou": boas-vindas, depoimento na hora certa, reativação e
+  orçamento sem resposta. Use quando disser "o cliente fechou, e agora", "como
+  peço depoimento", "cliente sumiu".
 ---
 
 # /pos-venda — Depois do fechou

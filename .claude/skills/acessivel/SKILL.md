@@ -1,12 +1,9 @@
 ---
 name: acessivel
 description: >
-  Audita uma página em duas frentes num laudo só: consegue usar (WCAG 2.2 AA, foco, alvo,
-  teclado, formulário, contraste) e consegue esperar (LCP, INP, CLS). Devolve as correções
-  priorizadas, com número, e aplica se o usuário pedir.
-  Use quando o usuário disser "meu site é acessível?", "minha mãe não consegue usar",
-  "meu site tá lento", "a página pula quando carrega", "no celular trava", "demora pra abrir",
-  "o cliente reclamou que não consegue clicar", "passa no PageSpeed?", ou /acessivel.
+  Laudo de acessibilidade e velocidade da página: WCAG, teclado, contraste, LCP,
+  CLS. Use quando disser "meu site é acessível?", "tá lento", "no celular
+  trava".
 ---
 
 # /acessivel — Consegue usar, e consegue esperar

@@ -1,16 +1,9 @@
 ---
 name: conciliar
 description: >
-  Bate o extrato do banco (OFX ou CSV de Nubank PJ, Itaú, BB, Inter) com o que deveria ter
-  entrado e saído: faturas de proposta e contrato, relatório da maquininha, cobranças Pix e
-  os lançamentos do caixa. Devolve a conciliação do mês com o que casou, o que só está no
-  banco (tarifa, juros, Pix sem nome), o que só está nos seus registros (cliente que não
-  pagou, que vai direto pra cobrança) e o quadro que fecha a zero. Toda linha é casada por
-  comando, com a tolerância escrita, e nenhuma diferença some.
-  Use quando o usuário disser "bate o extrato com o que eu vendi", "o saldo não fecha",
-  "tem um pix que não sei de quem é", "caiu menos do que eu cobrei", "quem não me pagou
-  esse mês", "conciliação bancária", "confere o extrato", "sobrou dinheiro na conta e não
-  sei de onde", "importa o OFX", "faz a conciliação de setembro", ou /conciliar.
+  Bate o extrato do banco (OFX ou CSV) com vendas, maquininha e caixa até fechar
+  a zero. Use quando disser "o saldo não fecha", "bate o extrato", "tem um Pix
+  que não sei de quem é".
 ---
 
 # /conciliar — O banco contra os seus registros

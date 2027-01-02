@@ -1,14 +1,9 @@
 ---
 name: confirmacao-de-agenda
 description: >
-  Mede quanto o cliente que marca e não vem custa por mês, em reais, a partir da exportação
-  da agenda ou da contagem da semana, e monta o que derruba esse número: a régua de três
-  toques, a política de cancelamento e remarcação, a regra de sinal e a meta numérica
-  (ex.: de 25% pra 10%). Sai em `agenda/confirmacao.md`, com a conta feita por comando.
-  Use quando o usuário disser "o cliente marca e não vem", "quanto eu perco com falta",
-  "muita gente falta", "como confirmar a consulta", "posso cobrar quem falta", "cobrar sinal
-  pra marcar", "política de cancelamento", "remarcação em cima da hora", "furaram comigo de
-  novo", "lembrete de horário", ou /confirmacao-de-agenda.
+  Quanto a falta custa por mês, e a régua de confirmação, o sinal e a política
+  de cancelamento. Use quando disser "o cliente marca e não vem", "muita gente
+  falta".
 ---
 
 # /confirmacao-de-agenda — O horário que ficou vazio

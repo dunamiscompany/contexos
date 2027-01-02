@@ -1,16 +1,9 @@
 ---
 name: pessoa
 description: >
-  Mantém uma ficha por pessoa que importa pro negócio (cliente com pasta, fornecedor,
-  parceiro, jornalista, quem indica) em `pessoas/<slug>.md`: papel, como chegou, o que
-  importa pra ela, último contato, próximo passo e as promessas dos dois lados. Gera por
-  script o índice com quem ficou no vácuo, o que está atrasado e os aniversários e
-  renovações próximos, pra não reexplicar ninguém a cada sessão.
-  Use quando o usuário disser "anota que a Carla prefere", "quem eu deixei sem resposta",
-  "faz tempo que não falo com o fornecedor", "o que eu combinei com o João", "cria a ficha
-  do cliente", "salva o contato dessa jornalista", "quem eu prometi alguma coisa e não
-  entreguei", "quem faz aniversário esse mês", "o contrato de quem vence agora", "ele pediu
-  pra não receber mais mensagem", ou /pessoa.
+  Ficha por pessoa que importa (cliente, fornecedor, parceiro), com promessas e
+  quem ficou no vácuo. Use quando disser "anota que a Carla prefere", "quem eu
+  deixei sem resposta".
 ---
 
 # /pessoa — Quem eu deixei no vácuo

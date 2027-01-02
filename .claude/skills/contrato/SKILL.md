@@ -1,13 +1,9 @@
 ---
 name: contrato
 description: >
-  Monta o contrato de prestação de serviço a partir da proposta aceita: escopo do que está e do
-  que NÃO está incluso, prazo e o que acontece quando ele escorrega, pagamento e atraso, número
-  de revisões, cancelamento, propriedade do que foi entregue e dados pessoais. Entrega em HTML
-  com a identidade da marca, pronto pra assinar.
-  Use quando o usuário disser "preciso de um contrato", "o cliente aceitou a proposta",
-  "como formalizo", "contrato de prestação de serviço", "o que colocar no contrato",
-  "cliente pediu mais coisa e não estava combinado", ou /contrato.
+  Contrato de prestação de serviço a partir da proposta aceita: escopo, prazo,
+  pagamento, revisões. Use quando disser "preciso de um contrato", "o cliente
+  aceitou a proposta".
 ---
 
 # /contrato — O combinado escrito

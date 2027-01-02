@@ -1,10 +1,8 @@
 ---
 name: apresentacao
 description: >
-  Monta deck 16:9 com a identidade da marca pra reunião, pitch, treinamento ou aula, uma ideia por
-  slide, notas do apresentador, e duas versões (uma pra apresentar, uma pra enviar). Sai em HTML
-  navegável e PDF. Use quando o usuário pedir "apresentação", "slides", "deck", "pitch",
-  "vou apresentar pra", "PowerPoint", ou /apresentacao.
+  Deck 16:9 com a marca, uma ideia por slide e notas, em HTML e PDF. Use quando
+  disser "apresentação", "slides", "pitch", "PowerPoint", "vou apresentar pra".
 ---
 
 # /apresentacao — Deck de reunião e pitch

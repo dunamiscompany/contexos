@@ -5,16 +5,9 @@ fontes: >
   13.105/2015), Lei 14.451/2022 e Lei 15.270/2025 — textos compilados no Planalto, conferidos
   em 23/09/2026. Citação completa, artigo por artigo, em templates/juridico/acordo-de-socios.md.
 description: >
-  Entrevista os sócios começando pelos cenários ruins (um sai, um morre, um para de trabalhar e
-  continua sócio, os dois empatam, um vende pra estranho) e devolve a folha de decisões pra levar
-  ao advogado: cada cláusula nomeada, o que a lei faz no silêncio do contrato, o que os sócios
-  querem no lugar, e se aquilo vai no contrato social ou fica no acordo. Confere que as
-  participações somam 100% e calcula vesting e haveres por comando.
-  Use quando o usuário disser "vou abrir empresa com um sócio", "meu sócio quer sair", "e se um
-  de nós morrer", "meu sócio parou de trabalhar e continua com metade", "a gente é 50/50 e não
-  consegue decidir", "como divido a empresa com ele", "preciso de acordo de sócios", "meu sócio
-  quer vender a parte dele", "quanto vale a parte de quem sai", "quero dar sociedade pra quem
-  trabalha comigo", ou /socios.
+  Entrevista os sócios pelos cenários ruins e entrega a folha de decisões pro
+  advogado. Use quando disser "vou abrir empresa com sócio", "meu sócio quer
+  sair", "acordo de sócios".
 ---
 
 # /socios — O que fazer quando a sociedade der errado

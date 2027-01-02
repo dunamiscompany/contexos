@@ -1,15 +1,8 @@
 ---
 name: custo-de-funcionario
 description: >
-  Calcula quanto custa contratar uma pessoa, por mês e por ano, rubrica por rubrica (FGTS,
-  13º, férias com terço, INSS patronal só onde cabe, RAT, provisão de rescisão, benefícios),
-  conforme o regime de quem contrata (MEI, Simples por anexo, Presumido), e compara CLT, PJ e
-  MEI pelo que a pessoa leva. Entrega o custo já no formato que o /projecao usa pra responder
-  "posso contratar", mais o teste de pejotização e um apêndice curto de vaga e entrevista.
-  Use quando o usuário disser "quanto custa contratar alguém", "quanto sai um funcionário de
-  3 mil", "CLT ou PJ", "vale mais contratar como MEI", "quanto custa a hora de um
-  funcionário", "quanto pago de encargo", "posso ter funcionário sendo MEI", "quero contratar
-  meu primeiro funcionário", "quanto custa meio período", ou /custo-de-funcionario.
+  Quanto custa contratar, por mês e por ano, encargo por encargo e por regime, e
+  CLT, PJ ou MEI. Use quando disser "quanto custa um funcionário", "CLT ou PJ".
 ---
 
 # /custo-de-funcionario — O que uma pessoa custa de verdade

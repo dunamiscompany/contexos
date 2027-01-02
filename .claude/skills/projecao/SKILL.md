@@ -1,17 +1,9 @@
 ---
 name: projecao
 description: >
-  Projeta o caixa dos próximos 3 a 6 meses em três cenários (pessimista, base, otimista), cada
-  um com a premissa escrita: receita mês a mês com a sazonalidade que o dono conhece, custos
-  fixos e variáveis, ponto de equilíbrio, caixa acumulado e a reserva se parar de entrar.
-  Responde por conta as perguntas do dono: se dá pra contratar, o que acontece se subir o
-  preço e perder cliente, quantos meses de caixa existem. Toda tabela sai por comando e é
-  conferida antes de entregar.
-  Use quando o usuário disser "como vai ficar o caixa nos próximos meses", "quantos meses
-  eu aguento", "se eu contratar alguém a 3 mil, fecha?", "se eu subir o preço e perder
-  cliente, sobra mais ou menos?", "projeção", "quanto preciso vender pra pagar as contas",
-  "dá pra pegar esse empréstimo", "vou ter caixa em janeiro?", "cenário pessimista",
-  ou /projecao.
+  Caixa dos próximos 3 a 6 meses em três cenários, com ponto de equilíbrio e
+  meses de reserva. Use quando disser "quantos meses eu aguento", "se eu
+  contratar, fecha?", "projeção".
 ---
 
 # /projecao — Os próximos meses, em cenários

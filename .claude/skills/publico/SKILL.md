@@ -1,11 +1,9 @@
 ---
 name: publico
 description: >
-  Descobre quem é o cliente real e o que ele de fato sente, minerando avaliação, comentário, grupo,
-  fórum e conversa, e conduzindo entrevista que não enviesa a resposta. Gera `_memoria/publico.md`,
-  que alimenta conteúdo, oferta, página e anúncio. Use quando o usuário disser "quem é meu cliente",
-  "não sei pra quem falo", "público-alvo", "persona", "o que o cliente quer", "por que não compram",
-  "entrevistar cliente", "analisar avaliações", ou /publico.
+  Descobre quem compra e o que sente, minerando avaliação e conversa, e grava
+  _memoria/publico.md. Use quando disser "quem é meu cliente", "público-alvo",
+  "por que não compram".
 ---
 
 # /publico — Quem compra e o que ele sente

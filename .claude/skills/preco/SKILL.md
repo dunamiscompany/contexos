@@ -1,10 +1,9 @@
 ---
 name: preco
 description: >
-  Ajuda a definir ou revisar preço: o que cobrar, como empacotar em faixas, qual métrica de cobrança,
-  como subir preço sem perder cliente e como responder "tá caro". Use quando o usuário disser
-  "quanto cobrar", "meu preço tá errado", "tá caro", "quero aumentar o preço", "como cobrar por isso",
-  "orçamento", "tabela de preços", "pacotes", "cobrar por hora ou por projeto", ou /preco.
+  Define ou revisa preço: quanto cobrar, faixas, aumento sem perder cliente e
+  resposta pro "tá caro". Use quando disser "quanto cobrar", "quero aumentar o
+  preço", "tabela de preços".
 ---
 
 # /preco — Quanto cobrar

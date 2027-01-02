@@ -1,14 +1,9 @@
 ---
 name: site
 description: >
-  Monta o site institucional inteiro, de quatro a seis páginas: home, sobre, serviços ou
-  produtos, casos, contato e privacidade, com menu e rodapé iguais em toda página, um CSS só
-  com os tokens da marca, title, description e schema próprios por página, sitemap e robots,
-  formulário que funciona sem servidor e a instrução de publicar com domínio próprio.
-  Use quando o usuário disser "quero um site", "preciso de um site pra minha empresa", "site
-  com várias páginas", "site institucional", "meu site é de 2015", "quero aparecer no Google
-  com um site de verdade", "site com página de serviços e contato", "colocar o site no ar",
-  "site pra clínica", "site pro escritório", ou /site.
+  Site institucional de 4 a 6 páginas com menu, SEO por página, sitemap e
+  formulário. Use quando disser "quero um site", "site institucional", "site com
+  várias páginas".
 ---
 
 # /site — O site inteiro, não uma página

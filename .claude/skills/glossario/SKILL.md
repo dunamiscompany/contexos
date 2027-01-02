@@ -1,16 +1,9 @@
 ---
 name: glossario
 description: >
-  Fecha o vocabulário de um sistema antes que ele se espalhe: um nome por conceito, a grafia que
-  vai no banco, a que vai na tela e a que vai no WhatsApp, e a lista fechada de estados de cada
-  coisa, com os casos de borda respondidos pelo dono. Varre o código que já existe e mostra onde
-  o mesmo conceito aparece com dois nomes e onde há estado que o glossário não conhece.
-  Use quando o usuário disser "cada parte do sistema chama a mesma coisa de um nome diferente",
-  "é orçamento ou proposta", "pedido pago e cancelado é o quê", "meu sistema tem uns status que
-  eu não sei de onde saíram", "quero definir os nomes antes de começar a programar", "a atendente
-  fala uma coisa e o sistema mostra outra", "toda vez que eu explico o sistema eu preciso
-  traduzir", "cliente parado é a partir de quantos dias", "preciso de um glossário do projeto",
-  ou /glossario.
+  Fecha os nomes e os estados de um sistema (banco, tela, WhatsApp) e acha no
+  código onde divergem. Use quando disser "é orçamento ou proposta?", "glossário
+  do projeto".
 ---
 
 # /glossario — Um nome por conceito

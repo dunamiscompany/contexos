@@ -1,14 +1,9 @@
 ---
 name: impressao
 description: >
-  Monta a peça que vai pra gráfica: cartão de visita, flyer A5 ou A4, tag de produto, adesivo,
-  ímã, cartaz. Sai o PDF no tamanho certo com sangria, a prévia em PNG pra olhar antes e a
-  mensagem pronta pra mandar junto com o arquivo. As medidas, o DPI de cada foto e a distância
-  do texto até o corte são conferidos por comando, no arquivo renderizado, não no olho.
-  Use quando o usuário disser "preciso de cartão de visita", "faz um flyer",
-  "quero mandar imprimir", "a gráfica pediu o arquivo com sangria", "a gráfica
-  devolveu meu arquivo", "panfleto pra distribuir", "adesivo pro pote", "tag pra roupa",
-  "cartaz pra vitrine", "arquivo em alta pra impressão", ou /impressao.
+  Peça pra gráfica (cartão, flyer, tag, adesivo, cartaz) em PDF com sangria e
+  DPI conferidos. Use quando disser "cartão de visita", "faz um flyer", "quero
+  mandar imprimir".
 ---
 
 # /impressao — Arquivo pra gráfica

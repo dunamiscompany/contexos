@@ -1,13 +1,9 @@
 ---
 name: audio
 description: >
-  Locução, trilha e efeito sonoro pra quem não tem estúdio nem ferramenta de áudio: spot de rádio e
-  de carro de som, voz pro Reels e pro anúncio, jingle cantado, vinheta, música de fundo e efeito.
-  Gera no computador do próprio usuário com o Mirli (grátis, sem conta, sem crédito), recusa modelo
-  cuja licença não permite uso comercial, mixa a voz por cima da trilha no volume certo e confere
-  duração e volume por comando antes de entregar. Use quando o usuário pedir "locução", "narração",
-  "voz pro vídeo", "spot", "carro de som", "jingle", "música da loja", "trilha", "música de fundo",
-  "vinheta", "efeito sonoro", "áudio pro anúncio", "não tenho programa de áudio", ou /audio.
+  Locução, spot, jingle, trilha e efeito gerados no próprio computador, mixados
+  e medidos. Use quando disser "locução", "carro de som", "jingle", "música de
+  fundo".
 ---
 
 # /audio — Voz, trilha e efeito sem estúdio

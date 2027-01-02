@@ -1,16 +1,9 @@
 ---
 name: decidir
 description: >
-  Entrevista o usuário, uma pergunta por vez, antes de uma decisão grande (abrir uma frente,
-  mudar preço, contratar, escolher entre duas ofertas, aceitar um cliente, mudar de nicho,
-  investir num sistema) até não sobrar ponta solta: alternativas de verdade, o que acontece se
-  não fizer nada, custo em dinheiro e tempo somado por comando, o risco que mata, como saber em
-  30, 60 e 90 dias se foi boa, e se dá pra voltar atrás. Devolve a decisão escrita em uma
-  página, com o que ficou de fora e a data de revisão.
-  Use quando o usuário disser "não sei se contrato", "tô na dúvida se aceito esse cliente",
-  "vale a pena abrir isso", "me ajuda a decidir", "recebi duas propostas", "tô pensando em
-  mudar de nicho", "será que eu subo o preço", "não consigo decidir", "faz sentido investir
-  nisso", ou /decidir.
+  Entrevista antes de uma decisão grande até não sobrar ponta solta, e escreve a
+  decisão numa página. Use quando disser "não sei se contrato", "me ajuda a
+  decidir", "vale a pena?".
 ---
 
 # /decidir — Fechar as pontas antes de decidir

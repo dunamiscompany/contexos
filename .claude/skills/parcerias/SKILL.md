@@ -1,16 +1,9 @@
 ---
 name: parcerias
 description: >
-  Encontra o parceiro complementar do negócio (mesmo público, produto diferente) e desenha a
-  ação conjunta: o que cada um dá e leva, o formato (combo, sorteio, evento, conteúdo cruzado,
-  desconto cruzado, indicação mútua), como medir e a mensagem de proposta. Cobre também criador
-  e influenciador local: como escolher pelo engajamento real, briefing de uma página, o que
-  pedir de entrega, valor ou permuta e o contrato mínimo.
-  Use quando o usuário disser "quero fazer uma parceria", "conhece alguém pra fazer uma ação
-  junto", "quero fechar com uma influenciadora da cidade", "quanto pago pra um influenciador",
-  "vale a pena mandar produto pra criador", "quero fazer um sorteio com outra loja",
-  "como proponho uma parceria", "combo com a loja do lado", "quero um criador de conteúdo
-  local", "briefing pra influencer", ou /parcerias.
+  Parceiro complementar ou influenciador local: ação conjunta, briefing, valor e
+  contrato mínimo. Use quando disser "quero fazer uma parceria", "quanto pago
+  pra um influenciador".
 ---
 
 # /parcerias — Crescer com quem já tem o seu cliente

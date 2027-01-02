@@ -1,17 +1,9 @@
 ---
 name: cadastro-clientes
 description: >
-  Pega a base de clientes do jeito que ela está (planilha, CSV, agenda do celular em .vcf,
-  contatos do Google, conversa exportada do WhatsApp) e devolve um arquivo só, limpo:
-  telefone que disca, CPF e CNPJ conferidos (inclusive o CNPJ com letras de julho/2026),
-  e-mail e CEP no formato certo, a mesma pessoa uma vez só, empresa separada de pessoa, quem
-  não compra há X meses marcado, e a base legal da LGPD registrada. É o arquivo que o
-  pós-venda, a sequência, a prospecção e o WhatsApp passam a ler.
-  Use quando o usuário disser "organiza minha lista de clientes", "minha planilha de
-  clientes tá uma bagunça", "tem cliente repetido", "quero saber quem não compra há meses",
-  "importa os contatos do meu celular", "tirar os clientes do WhatsApp pra uma planilha",
-  "o CNPJ do cliente não entra no sistema", "quantos clientes eu tenho de verdade",
-  "posso mandar mensagem pra essa lista?", "cadastro de clientes", ou /cadastro-clientes.
+  Limpa a base de clientes: telefone, CPF/CNPJ, repetidos, quem não compra há
+  meses e LGPD. Use quando disser "organiza minha lista de clientes", "tem
+  cliente repetido".
 ---
 
 # /cadastro-clientes — Uma base, limpa, que as outras skills leem

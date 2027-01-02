@@ -1,10 +1,9 @@
 ---
 name: revisao-semanal
 description: >
-  Ritual curto de fechamento de semana: o que saiu, o que performou, o que travou e o que entra na
-  semana seguinte, atualizando `tarefas.md` e `_memoria/estrategia.md`. Use quando o usuário disser
-  "revisão da semana", "fechar a semana", "balanço", "como foi a semana", "planejar a próxima
-  semana", ou /revisao-semanal.
+  Fecha a semana: o que saiu, o que performou, o que travou e o que entra na
+  próxima. Use quando disser "revisão da semana", "fechar a semana", "como foi a
+  semana".
 ---
 
 # /revisao-semanal — Fechamento de semana

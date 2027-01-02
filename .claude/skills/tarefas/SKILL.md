@@ -1,9 +1,8 @@
 ---
 name: tarefas
 description: >
-  Mantém o pipeline do negócio em `tarefas.md`: adiciona, fecha, prioriza e mostra o que está em jogo.
-  Use quando o usuário disser "minhas tarefas", "o que tenho pra fazer", "anota aí", "adiciona na lista",
-  "fechei o X", "pipeline", "/tarefas", ou pedir prioridade do dia/semana.
+  Mantém o pipeline em tarefas.md: adiciona, fecha e prioriza. Use quando disser
+  "minhas tarefas", "anota aí", "o que tenho pra fazer", "fechei o X".
 ---
 
 # /tarefas — Pipeline do negócio

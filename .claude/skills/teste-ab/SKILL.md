@@ -1,15 +1,9 @@
 ---
 name: teste-ab
 description: >
-  Desenha um teste A/B que termina em conclusão, não em opinião: hipótese em uma frase,
-  uma variável por vez, métrica primária e de guarda, amostra mínima e duração calculadas
-  por comando a partir da taxa atual e do tráfego, como dividir o público, a folha de
-  registro e a leitura no fim (ganhou, perdeu ou inconclusivo, e o que fazer em cada caso).
-  Quando o tráfego não fecha a conta, diz isso antes de começar e propõe o caminho que fecha.
-  Use quando o usuário disser "quero testar duas versões", "qual headline funciona melhor",
-  "testar o preço", "faz um teste A/B", "qual anúncio é melhor", "mudo a página ou testo",
-  "a versão B ganhou?", "quantas visitas preciso pro teste", "deu diferença mas não sei se
-  é real", "vale a pena testar isso", ou /teste-ab.
+  Teste A/B com hipótese, amostra e duração calculadas e a leitura no fim. Use
+  quando disser "quero testar duas versões", "qual headline funciona melhor", "a
+  versão B ganhou?".
 ---
 
 # /teste-ab — Experimento honesto

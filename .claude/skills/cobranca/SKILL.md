@@ -1,14 +1,9 @@
 ---
 name: cobranca
 description: >
-  Cobra parcela e mensalidade atrasada sem perder o cliente nem passar do que a lei permite:
-  lê a lista de quem deve (planilha, export do sistema ou conversa), calcula o valor corrigido
-  por comando (multa e juros pro rata, com fonte e data), monta a régua de cinco toques em dia
-  útil e escreve as mensagens de WhatsApp e e-mail no tom da marca, com o total recuperável.
-  Use quando o usuário disser "tem cliente me devendo", "como cobro sem ser chato", "a
-  mensalidade atrasou", "quanto eu posso cobrar de juros", "o cliente sumiu depois do boleto",
-  "quem eu cobro hoje", "mensagem de cobrança", "vou negativar o cliente", "posso protestar",
-  "quanto tenho a receber atrasado", ou /cobranca.
+  Cobra atrasado com multa e juro dentro da lei, régua em dia útil e mensagem no
+  tom da marca. Use quando disser "tem cliente me devendo", "mensagem de
+  cobrança", "a mensalidade atrasou".
 ---
 
 # /cobranca — O dinheiro que já é seu

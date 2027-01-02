@@ -1,13 +1,9 @@
 ---
 name: whatsapp
 description: >
-  Monta o atendimento por WhatsApp do negócio: mensagem de primeira resposta, respostas rápidas
-  pras perguntas que mais chegam, apresentação de preço sem perder a conversa, follow-up,
-  mensagem de ausência, e o texto de lista de transmissão. Também organiza o perfil comercial —
-  catálogo, saudação, etiqueta e link direto.
-  Use quando o usuário disser "responder no WhatsApp", "o que eu respondo quando perguntam o preço",
-  "mensagem pro cliente", "lista de transmissão", "status do WhatsApp", "atendimento",
-  "cliente pergunta e some", "modelo de mensagem", ou /whatsapp.
+  Atendimento por WhatsApp: primeira resposta, respostas rápidas, preço,
+  ausência e perfil comercial. Use quando disser "o que respondo quando
+  perguntam o preço", "lista de transmissão".
 ---
 
 # /whatsapp — O canal onde a venda acontece

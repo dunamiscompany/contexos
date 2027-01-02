@@ -1,12 +1,9 @@
 ---
 name: interface
 description: >
-  Define o padrão visual das telas de uso do negócio (botão, campo, tabela, painel, menu)
-  e entrega `identidade/interface.css` mais uma amostra navegável, com altura de controle,
-  camada de estado, densidade e os quatro estados de conteúdo (cheio, vazio, carregando, erro).
-  Use quando o usuário disser "meu sistema tá feio", "a tabela tá horrível", "padroniza os
-  botões", "os campos do formulário estão diferentes em cada tela", "cabe pouca coisa na tela",
-  "como deve ser o painel", "falta o estado vazio", ou /interface.
+  Padrão das telas de uso (botão, campo, tabela, painel) em interface.css, com
+  estado vazio e de erro. Use quando disser "meu sistema tá feio", "padroniza os
+  botões".
 ---
 
 # /interface — O padrão das telas de uso

@@ -1,10 +1,9 @@
 ---
 name: calendario
 description: >
-  Monta o calendário editorial do mês a partir do banco de pautas, com mix de funil, mix de formato,
-  alternância de capas no feed e as datas que importam pro nicho. Use quando o usuário pedir
-  "calendário de conteúdo", "planejar o mês", "o que postar essa semana", "cronograma de posts",
-  "planejamento editorial", ou /calendario.
+  Calendário editorial do mês a partir das pautas, com mix de funil, formato e
+  datas do nicho. Use quando disser "calendário de conteúdo", "o que postar essa
+  semana".
 
 
 ---

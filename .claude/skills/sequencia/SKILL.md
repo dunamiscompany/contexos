@@ -1,15 +1,9 @@
 ---
 name: sequencia
 description: >
-  Desenha uma série de mensagens automatizável, por e-mail ou WhatsApp: boas-vindas, nutrição,
-  orçamento ou carrinho parado, reativação, pós-compra e lista de espera. Cada mensagem sai com
-  gatilho, intervalo (D+0, D+2...), objetivo único, assunto, corpo pronto na voz do usuário, uma
-  chamada só e a condição de saída. Entrega em formato que cabe em Mailchimp, RD Station,
-  ActiveCampaign, Brevo, ManyChat ou envio manual com lembrete.
-  Use quando o usuário disser "sequência de e-mails", "e-mails de boas-vindas", "automação de
-  e-mail", "quero mandar uma série de mensagens", "régua de relacionamento", "fluxo de nutrição",
-  "recuperar carrinho abandonado", "e-mail de quem baixou o material", "mensagens depois que
-  a pessoa se cadastra", "lista de espera do lançamento", ou /sequencia.
+  Série de mensagens por e-mail ou WhatsApp (boas-vindas, nutrição, carrinho,
+  reativação). Use quando disser "sequência de e-mails", "automação de e-mail",
+  "carrinho abandonado".
 ---
 
 # /sequencia — Mensagens em série

@@ -1,11 +1,9 @@
 ---
 name: design-system
 description: >
-  Converte a identidade da marca em sistema de design reutilizável: gera `identidade/tokens.css`
-  (escala de cores, tipografia, espaçamento, radius, sombras) e `identidade/componentes.html`
-  (style guide visual navegável), validando contraste WCAG. Se a marca ainda não existe, propõe
-  3 direções pra escolher. Use quando o usuário pedir "design system", "tokens", "padronizar o
-  visual", "criar identidade visual", "minha marca não tem padrão", "guia de estilo", ou /design-system.
+  Transforma a identidade da marca em tokens.css e guia de componentes, com
+  contraste conferido. Use quando disser "design system", "padronizar o visual",
+  "criar identidade visual".
 ---
 
 # /design-system — Da marca ao sistema

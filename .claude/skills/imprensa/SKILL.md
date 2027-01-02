@@ -1,10 +1,9 @@
 ---
 name: imprensa
 description: >
-  Consegue mídia espontânea sem assessoria: encontra o jornalista certo, escreve a pauta, aproveita
-  assunto do momento e monta o material de imprensa. Focado em mídia local, regional e do setor.
-  Use quando o usuário disser "quero aparecer na imprensa", "release", "assessoria", "sair no jornal",
-  "chamar atenção da mídia", "pauta pra jornalista", "entrevista", "podcast", ou /imprensa.
+  Mídia espontânea sem assessoria: o jornalista certo, a pauta e o release, foco
+  local e do setor. Use quando disser "quero sair no jornal", "release", "pauta
+  pra jornalista".
 ---
 
 # /imprensa — Aparecer sem pagar mídia

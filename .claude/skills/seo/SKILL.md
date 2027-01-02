@@ -1,13 +1,9 @@
 ---
 name: seo
 description: >
-  Fluxo completo de SEO, GEO e Google Ads em 8 passos: pesquisa de demanda, análise de
-  concorrência, Google Meu Negócio, otimização on-page, estratégia de conteúdo, Google Ads,
-  checklist de monitoramento e GEO (aparecer em IAs como ChatGPT, Gemini, Perplexity).
-  Use quando o usuário pedir "seo", "geo", "palavras-chave", "google ads",
-  "aparecer no google", "aparecer no chatgpt", "aparecer nas ias",
-  "google meu negócio", "gmb", "analisar concorrência seo",
-  "pesquisa de nicho", "google trends".
+  SEO, GEO e Google Ads em 8 passos: demanda, concorrência, perfil do Google,
+  página, conteúdo e IAs. Use quando disser "aparecer no Google",
+  "palavras-chave", "aparecer no ChatGPT".
 
 
 ---

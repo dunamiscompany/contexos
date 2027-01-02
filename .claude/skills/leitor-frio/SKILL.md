@@ -1,17 +1,9 @@
 ---
 name: leitor-frio
 description: >
-  Testa a peça que vai pro cliente com leitores que nunca a viram. Monta 3 a 5 leitores frios
-  a partir dos perfis do público, mais o apressado no celular, que é obrigatório, e roda cada
-  um num subagente sem o contexto da sessão. Cada leitor responde em primeira pessoa o que
-  entendeu em 5 segundos, onde parou, quanto achou que custava, qual dúvida sobrou e o que faria
-  agora. Devolve os tropeços em que dois ou mais caíram, com a frase exata citada e a correção
-  sugerida, sem reescrever a peça.
-  Use quando o usuário disser "será que tá claro", "manda alguém ler isso", "pra mim faz
-  sentido mas não sei se pro cliente", "isso tá confuso?", "testa essa proposta antes de eu
-  mandar", "minha landing tá entendível", "ninguém responde minha proposta", "quero saber o
-  que o cliente entende disso", "essa bio explica o que eu faço", "lê como se fosse meu
-  cliente", ou /leitor-frio.
+  Testa a peça com 3 a 5 leitores que nunca a viram e devolve onde eles
+  tropeçaram. Use quando disser "será que tá claro?", "testa essa proposta antes
+  de eu mandar".
 ---
 
 # /leitor-frio — Quem lê pela primeira vez

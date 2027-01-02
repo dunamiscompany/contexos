@@ -1,15 +1,9 @@
 ---
 name: planilha
 description: >
-  Produz planilha Excel de verdade (.xlsx) a partir de uma conversa curta: orçamento, controle
-  de estoque, cronograma, tabela de preços, fluxo de caixa, lista de prospecção, controle de
-  pedidos. Com fórmula que recalcula, cabeçalho congelado e formatado, moeda e data no formato
-  certo, lista suspensa nas colunas de status e uma aba "Como usar". Também abre planilha ou
-  CSV que já existe, mostra o que tem dentro e propõe correção.
-  Use quando o usuário disser "faz uma planilha", "preciso de uma planilha de", "monta um
-  controle de estoque", "quero uma tabela no Excel", "planilha de orçamento", "cronograma
-  em planilha", "abre essa planilha", "conserta minha planilha", "essa fórmula não funciona",
-  "transforma esse CSV em planilha", ou /planilha.
+  Planilha Excel de verdade com fórmula viva, lista suspensa e aba de uso, ou
+  conserta a que existe. Use quando disser "faz uma planilha", "abre essa
+  planilha", "essa fórmula não funciona".
 ---
 
 # /planilha — Planilha que funciona

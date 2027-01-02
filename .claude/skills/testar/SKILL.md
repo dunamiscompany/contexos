@@ -1,17 +1,9 @@
 ---
 name: testar
 description: >
-  Monta a rede de segurança de um sistema que já está no ar sem nenhum teste, pelo que quebra
-  caro: dinheiro, cadastro e permissão primeiro, migração de banco depois, o resto só se sobrar.
-  Escreve os testes na convenção que o projeto já usa, roda a bateria e deixa por escrito o que
-  ficou sem teste e por quê, porque quem paga a bateria é o dono e decidir o que NÃO testar vale
-  tanto quanto decidir o que testar.
-  Use quando o usuário disser "toda vez que mexem quebra outra coisa", "tenho medo de mexer
-  nesse sistema", "como eu sei que não quebrei nada", "quebrou tudo depois da atualização",
-  "esse bug já voltou três vezes", "isso aqui tem teste?", "precisa de teste mesmo ou é
-  frescura", "o sistema errou o valor da cobrança", ou /testar.
-  Durante a construção de algo novo, teste é o Passo 6 do /backend. Auditar um sistema inteiro em
-  ordem de custo é /revisar-codigo.
+  Rede de testes pra sistema no ar sem teste, pelo que quebra caro: dinheiro,
+  cadastro, permissão. Use quando disser "toda vez que mexem quebra", "tenho
+  medo de mexer nesse sistema".
 ---
 
 # /testar — A rede embaixo do que já está no ar
