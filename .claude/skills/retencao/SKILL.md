@@ -1,16 +1,9 @@
 ---
 name: retencao
 description: >
-  Cuida de quem paga mensalidade, plano ou contrato mensal e está prestes a sair: lê o
-  export do sistema de cobrança ou a lista do mês, separa quem está ativo, quem sumiu (não
-  veio, não abriu, reclamou, pediu pausa) e quem cancelou, calcula churn, retenção e receita
-  em risco por script, entrega a planilha de saúde, a pesquisa de saída de três perguntas,
-  a oferta certa pra cada motivo e a mensagem de cada caso.
-  Use quando o usuário disser "meus alunos estão cancelando", "muita gente sumiu esse mês",
-  "quantos clientes eu perdi", "como seguro quem quer cancelar", "o cliente pediu pra
-  cancelar, o que eu respondo", "quero saber quem tá em risco", "qual meu churn",
-  "quanto eu perco por mês de mensalidade", "o aluno parou de vir mas ainda paga",
-  "pesquisa de cancelamento", ou /retencao.
+  Quem paga mensalidade e está saindo: churn e receita em risco calculados,
+  pesquisa e mensagem por caso. Use quando disser "meus alunos estão
+  cancelando", "qual meu churn".
 ---
 
 # /retencao — Quem some e quem cancela

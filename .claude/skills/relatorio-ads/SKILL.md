@@ -1,12 +1,9 @@
 ---
 name: relatorio-ads
 description: >
-  Gera relatório semanal de performance de anúncios pagos (Google Ads + Meta Ads). Lê CSVs
-  exportados das plataformas (ou prints) e devolve análise executiva com KPIs, top criativos,
-  alertas (queima de orçamento, CTR baixo, conversões caindo) e recomendações práticas pra
-  semana seguinte.
-  Use quando o usuário pedir "relatório de ads", "relatório de campanha", "como foram os ads",
-  "performance da semana", "relatorio meta", "relatorio google ads", ou /relatorio-ads.
+  Relatório semanal de Google e Meta Ads pelo CSV: indicadores, criativos,
+  alertas e o que fazer. Use quando disser "relatório de ads", "como foram os
+  anúncios", "performance da semana".
 
 
 ---

@@ -1,12 +1,9 @@
 ---
 name: movimento
 description: >
-  Define e conserta o movimento das peças: duração, curva, entrada ao rolar, hover, e o
-  respeito a quem pediu para reduzir animação. Entrega `identidade/movimento.css` com os
-  tokens e uma amostra navegável, ou audita a animação de uma peça que já existe.
-  Use quando o usuário disser "a animação tá estranha", "tá muito parado", "o menu abre
-  travado", "quero que apareça conforme rola", "tá dando enjoo de olhar", "a transição tá
-  lenta", "quero deixar mais vivo", ou /movimento.
+  Tokens de animação (duração, curva, entrada ao rolar) e auditoria do movimento
+  de uma peça. Use quando disser "a animação tá estranha", "tá muito parado", "a
+  transição tá lenta".
 ---
 
 # /movimento — Animação com número

@@ -1,10 +1,8 @@
 ---
 name: atualizar-sistema
 description: >
-  Atualiza o Contex OS pra versão nova sem tocar no trabalho do usuário: traz skills, templates e
-  scripts novos, preservando memória, marca, conteúdo e as skills que ele criou. Use quando o usuário
-  disser "atualiza o Contex OS", "atualiza o sistema", "saiu versão nova", "tem atualização",
-  "sincronizar skills", ou /atualizar-sistema. Não confundir com /atualizar, que cuida da memória do negócio.
+  Traz a versão nova do Contex OS sem tocar no trabalho do usuário. Use quando
+  disser "atualiza o Contex OS", "saiu versão nova", "atualiza o sistema".
 ---
 
 # /atualizar-sistema — Trazer a versão nova

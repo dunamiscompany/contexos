@@ -1,14 +1,9 @@
 ---
 name: reuniao
 description: >
-  Transforma reunião em ata curta, decisões com dono e prazo em data real, tarefas que entram
-  no pipeline e pendências com quem destrava. Recebe gravação (áudio ou vídeo), transcrição
-  pronta, link de vídeo ou anotação solta; transcreve por script quando houver chave, e diz o
-  que da reunião com cliente vira proposta ou contrato.
-  Use quando o usuário disser "gravei a reunião", "faz a ata", "o que ficou combinado",
-  "transcreve esse áudio", "anota o que decidimos", "resume a call com o cliente",
-  "quem ficou de fazer o quê", "tenho as anotações da reunião", "o que ficou pendente",
-  ou /reuniao.
+  Reunião vira ata, decisões com dono e prazo e tarefas no pipeline; transcreve
+  gravação. Use quando disser "gravei a reunião", "faz a ata", "o que ficou
+  combinado".
 ---
 
 # /reuniao — A ata e o que ficou combinado

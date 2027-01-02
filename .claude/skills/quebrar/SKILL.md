@@ -1,18 +1,9 @@
 ---
 name: quebrar
 description: >
-  Pega o escopo aprovado de um sistema e quebra em entregas pequenas e testáveis: cada uma
-  atravessa tela, regra e banco de ponta a ponta e termina com algo que o dono vê funcionando.
-  Sai a lista na ordem certa, com o que bloqueia o quê, estimativa em faixa com o motivo do
-  estouro, e a primeira entrega já detalhada pro /backend começar. Mantém a lista viva:
-  entrega feita ganha data, escopo que mudou vira entrega nova.
-  Use quando o usuário disser "por onde eu começo a construir", "quebra isso em partes",
-  "o escopo tá aprovado, e agora", "quanto tempo leva cada parte", "o que vem primeiro",
-  "o projeto tá grande demais", "o desenvolvedor pediu a lista do que fazer", "terminei
-  essa parte, qual é a próxima", "o cliente pediu uma coisa nova no meio", ou /quebrar.
-  Fronteira com as vizinhas: decidir o que entra e quanto custa é /escopo; escrever o código
-  é /backend; a rede de testes é /testar; o pipeline do negócio é /tarefas; o sistema já no
-  ar e com uso medido é /evoluir.
+  Quebra o escopo aprovado em entregas pequenas e testáveis, na ordem, com
+  estimativa em faixa. Use quando disser "por onde começo a construir", "quebra
+  isso em partes", "qual a próxima".
 ---
 
 # /quebrar — Do escopo à lista de entregas

@@ -1,14 +1,9 @@
 ---
 name: case
 description: >
-  Transforma um resultado real de cliente em case com prova: colhe os fatos (antes, depois,
-  fonte, data), calcula a variação por comando, escreve as três versões (três linhas pra bio e
-  proposta, um parágrafo pra post, uma página pra anexo), preenche o termo de autorização e
-  cataloga na biblioteca. Sem número com fonte, o case sai marcado como relato sem prova.
-  Use quando o usuário disser "quero contar o resultado que eu consegui pro cliente", "tenho um
-  caso de sucesso", "como mostro que o meu trabalho funciona", "o cliente teve resultado e
-  quero usar isso", "faz um case", "estudo de caso", "preciso de prova pra colocar na proposta",
-  "quero botar o resultado do cliente no site", "posso usar o nome do cliente?", ou /case.
+  Case de cliente com prova: antes, depois, fonte e variação calculada, em três
+  tamanhos. Use quando disser "tenho um caso de sucesso", "faz um case", "quero
+  mostrar o resultado".
 ---
 
 # /case — Resultado de cliente que vira prova

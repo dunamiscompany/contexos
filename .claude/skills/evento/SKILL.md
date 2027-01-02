@@ -1,14 +1,9 @@
 ---
 name: evento
 description: >
-  Planeja um evento do negócio, presencial ou online (workshop, live, aula aberta, webinar,
-  evento na loja, encontro de clientes), do objetivo à colheita: meta com número, formato e
-  duração, roteiro minuto a minuto, captação com lembretes em datas calculadas, lista de
-  checagem de logística, o que dizer no fim e o que fazer com gravação, lista e presentes
-  nas 48 horas seguintes.
-  Use quando o usuário disser "quero fazer uma live", "vou dar um workshop", "aula aberta",
-  "webinar", "evento na loja", "como organizo um evento", "vou fazer uma degustação",
-  "encontro com clientes", "roteiro da live", "ninguém apareceu no meu evento", ou /evento.
+  Planeja live, workshop, webinar ou evento na loja, do objetivo ao que fazer
+  nas 48 h seguintes. Use quando disser "quero fazer uma live", "vou dar um
+  workshop", "evento na loja".
 ---
 
 # /evento — Workshop, live, aula aberta, evento na loja

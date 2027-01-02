@@ -1,17 +1,9 @@
 ---
 name: delivery
 description: >
-  Descobre quanto sobra de cada prato em cada canal de delivery, descontando a comissão do
-  plano, a taxa de pagamento online, o cupom que a loja bancou, a embalagem de entrega, a
-  entrega e a mensalidade rateada. Devolve o preço que fecha a conta em cada canal, o desconto
-  que cabe numa promoção sem prejuízo e a decisão por item: sair do canal, cobrar diferente,
-  empurrar pra venda direta ou promover. Toda taxa vem do contrato do usuário, nunca de tabela
-  fixa, e toda conta é feita por script.
-  Use quando o usuário disser "o iFood tá comendo meu lucro", "quanto sobra de cada prato no
-  aplicativo", "vale a pena vender no iFood", "qual plano do iFood compensa pra mim", "a taxa
-  subiu e agora", "posso dar cupom sem prejuízo", "quero tirar esse item do app", "dá pra
-  cobrar mais caro no aplicativo", "quero vender direto no WhatsApp", "quanto o app leva de
-  cada pedido", ou /delivery.
+  Quanto sobra de cada prato em cada app de delivery, o preço que fecha e o
+  cupom que cabe. Use quando disser "o iFood tá comendo meu lucro", "vale a pena
+  vender no iFood".
 ---
 
 # /delivery — Quanto sobra dentro do aplicativo

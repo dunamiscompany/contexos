@@ -1,11 +1,9 @@
 ---
 name: marca
 description: >
-  Define o lado verbal e estratégico da marca: posicionamento, a história em que o cliente é o herói,
-  voz, vocabulário e o que nunca se diz. Gera `identidade/marca.md` e calibra `_memoria/preferencias.md`.
-  Use quando o usuário disser "posicionamento", "minha marca", "o que me diferencia", "como me
-  apresentar", "tom de voz", "manifesto", "slogan", "bio", "não sei me descrever", "pareço igual aos
-  outros", ou /marca. Pro lado visual (cores, tipografia, tokens), veja /design-system.
+  Lado verbal da marca: posicionamento, história, voz, bio e o que nunca se diz.
+  Use quando disser "minha marca", "tom de voz", "bio", "pareço igual aos
+  outros". Visual é /design-system.
 ---
 
 # /marca — O que você é, e como você fala

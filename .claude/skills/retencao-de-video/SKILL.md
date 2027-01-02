@@ -1,16 +1,9 @@
 ---
 name: retencao-de-video
 description: >
-  Lê a curva de retenção de um vídeo longo do YouTube a partir do CSV do Studio, da tabela de
-  impressões e CTR e da transcrição com marcação de tempo. Classifica a forma da curva (queda
-  no gancho, degrau, sangria linear, pico de replay), devolve o segundo exato de cada queda
-  cruzado com o que você estava dizendo ali, aponta em que etapa do funil o vídeo perde gente,
-  e fecha com três correções por timestamp e uma regra pro próximo vídeo.
-  Use quando o usuário disser "por que as pessoas param de ver meu vídeo", "minha retenção tá
-  ruim", "o povo sai no começo", "onde eles desistem do vídeo", "baixei o CSV da retenção do
-  YouTube", "analisa a curva de retenção", "tem muita impressão e pouca visualização", "meu
-  vídeo tem view mas ninguém assiste até o fim", "o que eu conserto no próximo vídeo",
-  "quero saber em que minuto eu perdi a audiência", ou /retencao-de-video.
+  Lê a curva de retenção do YouTube e dá o segundo de cada queda, com a
+  correção. Use quando disser "por que param de ver meu vídeo", "minha retenção
+  tá ruim".
 ---
 
 # /retencao-de-video — Onde o vídeo perde gente

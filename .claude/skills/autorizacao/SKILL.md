@@ -6,16 +6,9 @@ fontes: >
   2.336/2023 e Res. CFO-196/2019 — textos oficiais, conferidos em 22/09/2026. Citação completa
   em templates/juridico/autorizacao-de-imagem.md e templates/juridico/aceite-de-entrega.md.
 description: >
-  Monta o termo que falta antes de publicar o cliente ou fechar o projeto: autorização de
-  imagem, voz e depoimento (foto de paciente, antes e depois, vídeo, áudio, foto de evento,
-  foto de equipe, imagem de menor) com a base da LGPD e do direito de imagem, e o aceite de
-  entrega que encerra as revisões e dispara a parcela final. Sai o termo pra assinar em HTML
-  e .docx, a versão curta pra mandar no WhatsApp, e o "sim" gravado na biblioteca.
-  Use quando o usuário disser "preciso que ela autorize a foto", "posso postar o depoimento
-  dele?", "quero usar o antes e depois", "o paciente deixa usar a imagem?", "tirei foto no
-  evento, posso publicar?", "termo de uso de imagem", "o cliente precisa assinar que recebeu",
-  "termo de aceite", "como fecho a entrega pra ele parar de pedir ajuste", "ele pediu pra
-  tirar a foto do ar", ou /autorizacao.
+  Termo de uso de imagem, voz e depoimento pela LGPD, e o aceite de entrega. Use
+  quando disser "posso postar a foto dele?", "quero usar o antes e depois",
+  "termo de aceite".
 ---
 
 # /autorizacao — O sim por escrito

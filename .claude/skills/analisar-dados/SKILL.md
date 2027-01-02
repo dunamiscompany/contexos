@@ -1,10 +1,9 @@
 ---
 name: analisar-dados
 description: >
-  Analisa um arquivo de dados (CSV, Excel, TXT, JSON) e gera um resumo executivo
-  com os principais insights, tendências e recomendações.
-  Use quando o usuário disser "analisa esse arquivo", "o que mostram esses dados",
-  "resume esses resultados", "analisa esse relatório", ou arrastar um arquivo de dados.
+  Lê CSV, Excel ou JSON e resume o que os números dizem, com tendência e
+  recomendação. Use quando disser "analisa esse arquivo", "o que esses dados
+  mostram".
 
 
 ---

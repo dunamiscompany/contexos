@@ -5,15 +5,9 @@ fontes: >
   e CPC art. 63 (redação da Lei 14.879/2024) — textos oficiais (Planalto), conferidos em
   23/09/2026. Citação completa, artigo por artigo, em templates/juridico/revisao-de-contrato.md.
 description: >
-  Lê o contrato que o cliente ou a empresa grande mandou pra assinar, ou o NDA que chegou antes
-  da reunião, e devolve o painel de risco: cláusula, qual é o problema, e a redação alternativa
-  pronta pra colar. Compara o que o contrato exige com o que o usuário realmente vende (prazo,
-  revisões, pagamento), mede multa e prazo por comando, e separa o que dá pra resolver na
-  conversa do que precisa de advogado.
-  Use quando o usuário disser "mandaram um contrato pra eu assinar", "esse contrato tá abusivo?",
-  "o que eu mudo antes de assinar", "recebi um NDA", "posso assinar isso?", "tem pegadinha nesse
-  contrato", "o cliente mandou o contrato dele", "eles querem todos os direitos do meu trabalho",
-  "a multa desse contrato é normal?", "60 dias pra pagar é normal?", ou /revisar-contrato.
+  Lê o contrato ou NDA que mandaram e devolve cada cláusula de risco com redação
+  alternativa. Use quando disser "mandaram um contrato pra eu assinar", "esse
+  contrato tá abusivo?".
 ---
 
 # /revisar-contrato — O contrato que chegou pra assinar

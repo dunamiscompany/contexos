@@ -1,16 +1,9 @@
 ---
 name: briefing
 description: >
-  Monta o questionário pra mandar pra quem tem a resposta e não está na conversa: o cliente
-  que não passou o briefing, o contador que não disse o enquadramento, o sócio que não
-  decidiu. Confere por comando quais campos do briefing estão vazios, gera só as perguntas
-  que destravam esses campos, ordenadas do que pesa mais pro que pesa menos, e na volta lê a
-  resposta e preenche o briefing dizendo qual skill já dá pra rodar.
-  Use quando o usuário disser "o cliente não mandou o briefing", "preciso de perguntas pro
-  cliente", "monta um questionário", "não tenho informação pra fazer a proposta", "o cliente
-  não responde o que eu preciso", "manda um formulário pra ele preencher", "o que eu pergunto
-  pro contador", "preciso perguntar pro meu sócio", "o cliente respondeu, agora o que eu faço
-  com isso", "briefing incompleto", ou /briefing.
+  Questionário só com o que falta, pra quem tem a resposta (cliente, contador,
+  sócio), e lê a volta. Use quando disser "o cliente não mandou o briefing",
+  "monta um questionário".
 ---
 
 # /briefing — As perguntas que estão travando o trabalho

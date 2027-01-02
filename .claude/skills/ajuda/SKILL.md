@@ -1,10 +1,8 @@
 ---
 name: ajuda
 description: >
-  Responde "o que eu faço agora?": recomenda a skill certa a partir do que o usuário quer fazer e do
-  estado atual do workspace, em vez de listar tudo. Use quando o usuário disser "ajuda", "o que eu
-  faço", "quais comandos existem", "como faço pra", "tô perdido", "não sei onde começar",
-  "o que esse sistema faz", ou /ajuda.
+  Recomenda o próximo passo e a skill certa pelo estado do workspace. Use quando
+  disser "tô perdido", "o que eu faço agora", "o que esse sistema faz".
 ---
 
 # /ajuda — Qual skill usar agora

@@ -1,13 +1,9 @@
 ---
 name: caixa
 description: >
-  Fecha o mês do negócio: quanto entrou, quanto saiu, quanto sobrou de verdade, qual serviço ou
-  produto dá lucro, quanto custa a hora de trabalho e o que a conta permite decidir (contratar,
-  aumentar preço, cortar gasto). Lê extrato ou planilha quando existir, ou monta a partir de uma
-  conversa curta. Toda conta é somada por comando, nunca estimada.
-  Use quando o usuário disser "quanto eu ganhei esse mês", "fecha o caixa", "quanto sobrou",
-  "não sei pra onde vai o dinheiro", "esse trabalho vale a pena", "quanto custa minha hora",
-  "posso contratar alguém", "tô trabalhando muito e sobrando pouco", ou /caixa.
+  Fecha o mês: quanto entrou, saiu e sobrou, o que dá lucro e quanto custa a
+  hora. Use quando disser "quanto eu ganhei esse mês", "fecha o caixa", "não sei
+  pra onde vai o dinheiro".
 ---
 
 # /caixa — O dinheiro do mês

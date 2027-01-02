@@ -1,13 +1,9 @@
 ---
 name: pausar
 description: >
-  Fecha a sessão no meio de um trabalho sem perder o fio: registra em `_memoria/sessao.md` o que
-  estava sendo feito, em que arquivo, o que foi decidido, o que falta, a próxima ação concreta e o
-  que o usuário ainda precisa responder. Formato fixo de até 20 linhas, substituído a cada pausa.
-  O `/abrir` lê esse arquivo na sessão seguinte e retoma de onde parou.
-  Use quando o usuário disser "vou parar por aqui", "continuo amanhã", "pausa", "preciso sair",
-  "salva onde parei", "guarda o que a gente fez", "depois eu volto nisso", "fecha por hoje",
-  "anota onde ficou", "tô saindo", ou /pausar.
+  Registra onde o trabalho parou e a próxima ação em _memoria/sessao.md pra
+  retomar depois. Use quando disser "vou parar por aqui", "continuo amanhã",
+  "salva onde parei".
 ---
 
 # /pausar — Fechar no meio e voltar de onde parou

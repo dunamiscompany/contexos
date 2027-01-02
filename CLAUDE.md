@@ -127,6 +127,11 @@ Antes de executar qualquer tarefa, verificar se existe skill relevante
 em `.claude/skills/`. Se encontrar, seguir as instruções da skill. Se
 não encontrar, executar a tarefa normalmente.
 
+A lista de skills que a IA recebe tem tamanho limitado: com muita skill
+instalada, as menos usadas chegam só com o nome, sem descrição. Se o pedido não
+casa com nenhuma descrição da lista, conferir a tabela "O que o Contex OS já
+resolve" em `templates/skills/catalogo.md` antes de fazer sem skill.
+
 Ao concluir uma tarefa que não tinha skill mas parece repetível (o
 usuário provavelmente vai pedir de novo no futuro), perguntar:
 
@@ -209,7 +214,9 @@ Quando o usuário pedir skill nova:
    criar dentro da pasta da skill
 5. Toda skill nova precisa de `description` que diga **quando** invocar
    (com as palavras que o usuário usaria), sem isso a skill nunca é
-   encontrada
+   encontrada. E curta, até 200 caracteres: o que faz numa frase, depois
+   "Use quando" com 2 a 4 pedidos reais. A lista de skills tem orçamento, e
+   descrição comprida numa skill tira a descrição de outra
 6. Seguir o formato das skills que já existem: frontmatter com `name` e
    `description`, corpo com dependências, workflow e regras
 7. Skill que orienta com lei em cima (puxa de `templates/juridico/`) declara

@@ -1,15 +1,9 @@
 ---
 name: obrigacoes
 description: >
-  Monta o calendário fiscal do negócio conforme o enquadramento (MEI, ME no Simples, autônomo
-  com carnê-leão ou quem ainda não formalizou): o que pagar, em que dia, quanto, as declarações
-  do ano, o teto de faturamento e o que acontece ao estourar, quando compensa virar ME, o que
-  precisa de contador e os sinais de que o enquadramento está errado. Toda data é calculada por
-  comando e todo valor sai com fonte oficial e data de conferência.
-  Use quando o usuário disser "quando vence o DAS", "quanto é o MEI esse ano", "estourei o
-  limite do MEI", "preciso virar ME?", "que impostos eu pago", "tem declaração pra entregar",
-  "quando é a declaração do MEI", "preciso de contador?", "sou autônomo, como pago imposto",
-  "calendário de impostos", ou /obrigacoes.
+  Calendário fiscal por enquadramento (MEI, Simples, autônomo): o que pagar,
+  quando e quanto, com fonte. Use quando disser "quando vence o DAS", "estourei
+  o MEI", "que impostos eu pago".
 ---
 
 # /obrigacoes — O calendário fiscal do negócio

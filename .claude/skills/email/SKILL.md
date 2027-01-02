@@ -1,12 +1,9 @@
 ---
 name: email
 description: >
-  Desenha e-mail em HTML que chega inteiro na caixa de entrada: estrutura em tabela, 600px,
-  CSS inline, botão que funciona no Outlook, modo escuro, preheader e o descadastro em um
-  clique exigido por Gmail e Yahoo.
-  Use quando o usuário disser "e-mail para a lista", "newsletter", "e-mail de promoção",
-  "disparo para os clientes", "e-mail bonito", "e-mail com o layout da marca", "campanha de
-  e-mail", "o e-mail chegou quebrado", "caiu no spam", ou /email.
+  E-mail em HTML pra lista que chega inteiro: Outlook, modo escuro, descadastro.
+  Use quando disser "newsletter", "e-mail de promoção", "o e-mail chegou
+  quebrado", "caiu no spam".
 ---
 
 # /email — E-mail em HTML

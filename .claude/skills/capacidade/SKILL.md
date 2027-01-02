@@ -1,16 +1,9 @@
 ---
 name: capacidade
 description: >
-  Mede o teto físico da agenda: quantas horas o negócio tem pra vender por semana, quanto
-  disso está ocupado em cada dia e cada hora, quanto a hora vazia custa e qual é a receita
-  máxima da estrutura de hoje. Devolve os três maiores buracos da agenda com uma ação cada
-  (promoção de horário, encaixe, bloqueio) e a conta de quando mais uma cadeira, sala ou
-  profissional se paga.
-  Use quando o usuário disser "quanto eu consigo atender por mês", "minha agenda tem buraco",
-  "terça de manhã é sempre vazia", "vale a pena contratar mais um", "cabe mais uma cadeira",
-  "quanto eu perco com horário vazio", "tô lotado mas não sobra dinheiro", "quanto dá pra
-  faturar no máximo", "preciso abrir mais horário?", "meu salão tá cheio só no sábado",
-  ou /capacidade.
+  Teto da agenda: horas vendáveis, buracos, quanto a hora vazia custa e quando
+  contratar se paga. Use quando disser "minha agenda tem buraco", "cabe mais uma
+  cadeira?".
 ---
 
 # /capacidade — O teto da agenda

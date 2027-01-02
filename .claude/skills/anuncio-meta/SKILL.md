@@ -1,14 +1,9 @@
 ---
 name: anuncio-meta
 description: >
-  Escreve anúncio pago pra Instagram e Facebook (feed, Reels e Stories): de 3 a 5 ideias de fato
-  diferentes entre si, cada uma com gancho do primeiro quadro, texto principal, título, descrição,
-  texto na tela e botão, no limite que a Meta mostra sem cortar, com link UTM por criativo. Serve
-  pra público frio e pra remarketing. Entrega os arquivos pra subir no Gerenciador de Anúncios, não
-  publica nada. Use quando o usuário disser "anúncio pro Instagram", "anúncio no Facebook",
-  "impulsionar", "criativo pra Meta", "copy de anúncio", "meu anúncio não vende", "anúncio de
-  remarketing", "tráfego pago no Insta", ou /anuncio-meta. Pra anúncio de busca no Google, é
-  /anuncio-google.
+  Anúncio pago pro Instagram e Facebook: 3 a 5 ideias, texto no limite da Meta e
+  UTM. Use quando disser "anúncio pro Insta", "impulsionar", "criativo pra
+  Meta".
 ---
 
 # /anuncio-meta — Anúncio pago no Instagram e no Facebook

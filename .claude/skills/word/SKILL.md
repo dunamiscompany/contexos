@@ -1,15 +1,9 @@
 ---
 name: word
 description: >
-  Exporta proposta, contrato, documento ou qualquer texto em markdown pra .docx editável, que
-  abre no Word, no Google Docs e no LibreOffice: títulos, negrito, listas, tabela, quebra de
-  página, link, cabeçalho e rodapé com o nome do negócio, fonte e cor da marca. Salva o .docx
-  ao lado do original e diz o que se perde no caminho. Também compara o Word que o cliente
-  devolveu com o que foi enviado.
-  Use quando o usuário disser "manda em Word", "o cliente pediu em .docx", "quero editar no
-  Word", "exporta pra Word", "versão editável", "salva como docx", "preciso do contrato em Word
-  pra ele alterar", "abre no Google Docs?", "o cliente devolveu o contrato alterado, o que
-  mudou?", ou /word.
+  Exporta proposta, contrato ou texto pra .docx editável com a marca, e compara
+  o que o cliente devolveu. Use quando disser "manda em Word", "o cliente pediu
+  em .docx", "versão editável".
 ---
 
 # /word — Versão editável em .docx

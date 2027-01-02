@@ -1,11 +1,9 @@
 ---
 name: revisar-design
 description: >
-  Audita a qualidade visual de uma peça (HTML, screenshot, PDF ou URL): contraste WCAG com número,
-  hierarquia tipográfica, alinhamento, aderência aos tokens da marca, legibilidade no celular e os
-  sinais que denunciam peça gerada por IA. Devolve correções priorizadas. Use quando o usuário pedir
-  "revisa o design", "tá bom visualmente?", "o que melhorar nesse layout", "audita essa página",
-  "ficou com cara de IA", "parece template", ou /revisar-design.
+  Audita o visual de uma peça: contraste, hierarquia, alinhamento, marca,
+  celular e cara de IA. Use quando disser "revisa o design", "tá bom
+  visualmente?", "parece template".
 ---
 
 # /revisar-design — Auditoria visual

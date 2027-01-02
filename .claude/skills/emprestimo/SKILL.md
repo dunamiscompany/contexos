@@ -1,16 +1,9 @@
 ---
 name: emprestimo
 description: >
-  Responde "esse dinheiro custa quanto de verdade?" com as propostas na mão: empréstimo do
-  banco (Price ou SAC, com IOF, tarifa e seguro embutido), antecipação de recebível da
-  maquininha e compra parcelada com juros escondidos. Calcula o CET real de cada proposta
-  por comando, monta as tabelas de amortização em planilha, diz qual proposta e por quê, em
-  que mês a parcela aperta, e entrega a parcela pronta pra testar nos três cenários do /projecao.
-  Use quando o usuário disser "o banco me ofereceu um empréstimo", "vale a pena pegar esse
-  dinheiro", "qual dessas propostas é melhor", "quanto vou pagar no total", "a taxa é 1,99%
-  ao mês, é caro?", "antecipar as vendas da maquininha compensa?", "12 vezes sem juros ou à
-  vista com desconto?", "quero trocar uma dívida cara por uma mais barata", "a parcela cabe
-  no meu caixa?", "o que é CET", ou /emprestimo.
+  CET real de empréstimo, antecipação da maquininha e compra parcelada, com
+  tabela e parcela no caixa. Use quando disser "o banco me ofereceu um
+  empréstimo", "vale a pena antecipar?".
 ---
 
 # /emprestimo — Quanto o dinheiro custa

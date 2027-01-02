@@ -1,9 +1,9 @@
 ---
 name: novo-projeto
 description: >
-  Cria uma pasta de projeto nova com `CLAUDE.md` dedicado, depois de uma entrevista curta sobre
-  o projeto (cliente, objetivo, entregas previstas). Use quando o usuário disser "novo projeto",
-  "novo cliente", "/novo-projeto", "começar projeto pra X" ou pedir pra estruturar um trabalho novo.
+  Cria a pasta de um projeto ou cliente novo com CLAUDE.md próprio, depois de
+  uma entrevista curta. Use quando disser "novo projeto", "novo cliente",
+  "começar projeto pra X".
 ---
 
 # /novo-projeto — Pasta de projeto novo com contexto dedicado

@@ -1,15 +1,9 @@
 ---
 name: novidades
 description: >
-  Transforma o histórico do código num aviso que o cliente entende: lê o intervalo que você
-  pedir (última semana, entre duas versões), joga fora o que é conversa interna, agrupa o
-  resto em Novo, Melhorado e Corrigido, e escreve o texto na voz da marca. Sai a lista
-  completa, a mensagem de cinco linhas pro WhatsApp e o bloco pronto pro e-mail.
-  Use quando o usuário disser "o que mudou no sistema esse mês", "preciso avisar os clientes
-  da atualização", "meus clientes não sabem que eu melhorei o sistema", "ninguém percebeu que
-  eu arrumei aquilo", "saiu versão nova, e agora", "escrever o changelog", "mandar as
-  novidades no WhatsApp", "transformar os commits em texto que o cliente entende", "toda
-  semana eu mexo no sistema e não conto pra ninguém", ou /novidades.
+  Transforma os commits do sistema em aviso de novidades pro cliente, no
+  WhatsApp e no e-mail. Use quando disser "o que mudou no sistema", "changelog",
+  "avisar da atualização".
 ---
 
 # /novidades — O que mudou no sistema, na língua do cliente

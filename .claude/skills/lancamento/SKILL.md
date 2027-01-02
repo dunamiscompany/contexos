@@ -1,16 +1,9 @@
 ---
 name: lancamento
 description: >
-  Planeja e orquestra um lançamento em três fases: pré (lista, conteúdo de antecipação,
-  captação), durante (abertura, janela de venda, urgência honesta, atendimento) e pós
-  (depoimento, lista de espera ou reabertura, medição). Entrega o plano com calendário em
-  datas conferidas por comando, a lista de peças de cada fase com a skill que produz cada
-  uma, as mensagens-chave e a meta em número. Serve pra curso, turma, produto, serviço
-  novo, promoção de época e inauguração.
-  Use quando o usuário disser "vou lançar um curso", "abrir turma nova", "vou lançar um
-  produto", "quero fazer uma promoção de Black Friday", "vou inaugurar a loja", "como faço
-  um lançamento", "quero abrir as vendas", "vou soltar uma novidade", "quero encher a turma",
-  "montar a campanha de lançamento", ou /lancamento.
+  Plano de lançamento em pré, durante e pós, com datas conferidas, peças e meta
+  em número. Use quando disser "vou lançar um curso", "abrir turma", "Black
+  Friday", "inaugurar a loja".
 ---
 
 # /lancamento — Abrir vendas com começo, meio e fim

@@ -1,10 +1,9 @@
 ---
 name: ideias
 description: >
-  Monta e mantém o banco de pautas do negócio em `conteudo/pautas.md`: cada ideia com a
-  origem rastreável (dor real, pergunta do público, objeção de venda, gap do concorrente, sazonalidade).
-  Use quando o usuário disser "não sei o que postar", "me dá ideias de conteúdo", "banco de pautas",
-  "sobre o que falar", "acabaram os assuntos", "ideia de post", ou /ideias.
+  Banco de pautas do negócio, cada ideia com a origem: dor, pergunta, objeção,
+  data. Use quando disser "não sei o que postar", "me dá ideias de conteúdo",
+  "acabaram os assuntos".
 
 
 ---

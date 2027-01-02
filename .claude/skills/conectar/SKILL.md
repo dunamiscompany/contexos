@@ -1,17 +1,9 @@
 ---
 name: conectar
 description: >
-  Liga uma ferramenta de fora ao sistema, uma tela por vez, pra quem nunca mexeu com chave
-  de API: diz o que a ferramenta habilita e quais skills passam a funcionar, onde a chave
-  nasce, a linha exata pra colar no .env, o teste por comando que prova que funcionou e o
-  conserto dos três erros mais comuns. Cobre OpenAI e Gemini (foto e transcrição), Meta,
-  WhatsApp Business, Notion, Gmail, Google Analytics, Vercel, Netlify, Cloudflare, Supabase,
-  Mailchimp e Brevo. Termina marcando a ferramenta no CLAUDE.md, sem nunca escrever a chave
-  em outro lugar além do .env.
-  Use quando o usuário disser "como ligo o Notion", "onde coloco a chave", "quero que gere
-  as fotos", "conectar o Instagram", "instalar o Analytics", "como publico o site pela
-  Vercel", "colei a chave e não funcionou", "que ferramentas dá pra ligar", "o que é esse
-  .env", "deu erro de chave inválida", ou /conectar.
+  Liga ferramenta de fora (OpenAI, Meta, Notion, Vercel, Supabase) com a chave
+  guardada e testada. Use quando disser "onde coloco a chave", "como ligo o
+  Notion", "deu chave inválida".
 ---
 
 # /conectar — Ligar uma ferramenta

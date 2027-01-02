@@ -955,6 +955,18 @@ const NAO_SAO_SKILLS = new Set([
   "status",                                       // comando do próprio Claude Code, citado no permissoes.md
 ]);
 
+// Teto da description de uma skill do produto. As 120 cabem em ~22 mil
+// caracteres com descrição de até 200; em 01/2027 elas somavam 77 mil, e a lista
+// passava do que o Claude Code reserva, então as menos usadas ficavam só com o
+// nome.
+const TETO_DESCRICAO = 200;
+
+// Texto da description já desdobrado numa linha, em bloco (>) ou na mesma linha.
+function descricaoDe(fm) {
+  const d = (fm.match(/(?:^|\n)description:[ \t]*[>|]?[-+]?[ \t]*\r?\n?([\s\S]*?)(?=\r?\n[A-Za-z_]+:|$)/) || [])[1] || "";
+  return d.replace(/\s+/g, " ").trim().replace(/^(["'])([\s\S]*)\1$/, "$2");
+}
+
 function mdsDe(raiz) {
   const achados = [];
   const anda = (p) => {
@@ -1036,6 +1048,15 @@ function verSistema(raiz = ".") {
     } else if (!/use\s+quando/i.test(fm)) { // description em bloco (>) quebra a linha entre as duas palavras
       erro(`${nome}: description sem gatilho ("Use quando o usuário disser…") — sem isso a skill não é acionada pelo que o usuário fala`);
     } else skillsOk++;
+
+    // A lista de skills tem orçamento (ver a seção 8): descrição longa numa skill
+    // tira a descrição de outra. Do produto, passou do teto é erro; a que o
+    // usuário criou só ganha o aviso.
+    const tamDesc = descricaoDe(fm).length;
+    if (tamDesc > TETO_DESCRICAO) {
+      const msg = `${nome}: description com ${tamDesc} caracteres (teto ${TETO_DESCRICAO}): o que faz numa frase e 2 a 4 pedidos no "Use quando"`;
+      if (proprias.includes(nome)) info(msg); else erro(msg);
+    }
 
     if (/templates\/juridico\//.test(t)) {
       juridicas++;
@@ -1194,15 +1215,17 @@ function verSistema(raiz = ".") {
   // Code reserva 1% da janela pra essa lista (skillListingBudgetFraction) e, quando
   // passa, tira a descrição das skills menos usadas; o Codex reserva 2% e encurta.
   // Sem descrição, a skill só dispara pelo nome. Número medido, não estimado.
-  let chars = 0;
+  let chars = 0, soDesc = 0;
   for (const n of pastas) {
     const f = path.join(dirSkills, n, "SKILL.md");
     if (!fs.existsSync(f)) continue;
     const fm = (fs.readFileSync(f, "utf8").match(/^---\r?\n([\s\S]*?)\r?\n---/) || [])[1] || "";
-    const d = (fm.match(/(?:^|\n)description:[ \t]*>?-?[ \t]*\r?\n?([\s\S]*?)(?=\r?\n[A-Za-z_]+:|$)/) || [])[1] || "";
-    chars += n.length + d.replace(/\s+/g, " ").trim().length;
+    const d = descricaoDe(fm).length;
+    chars += n.length + d;
+    soDesc += d;
   }
-  info(`lista de skills que entra em toda sessão: ${pastas.length} nomes e descrições, ${chars.toLocaleString("pt-BR")} caracteres`);
+  const media = pastas.length ? Math.round(soDesc / pastas.length) : 0;
+  info(`lista de skills que entra em toda sessão: ${pastas.length} nomes e descrições, ${chars.toLocaleString("pt-BR")} caracteres (média de ${media} por descrição)`);
 }
 
 // ─────────────────────────── SEGREDO ───────────────────────────

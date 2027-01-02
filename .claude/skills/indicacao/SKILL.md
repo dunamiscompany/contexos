@@ -1,15 +1,9 @@
 ---
 name: indicacao
 description: >
-  Desenha o programa de indicação do negócio: quem indica (cliente, parceiro ou afiliado),
-  o que cada lado ganha, como rastrear quem trouxe quem, o pedido na hora certa, as mensagens
-  prontas, os termos em uma página e a medição do mês. Faz a conta por comando: quanto custa
-  um cliente indicado, quanto custa um por anúncio, e a partir de que recompensa o programa
-  deixa de compensar.
-  Use quando o usuário disser "quero que meu cliente traga cliente", "programa de indicação",
-  "indique e ganhe", "quanto eu dou pra quem indica", "quero ter afiliado", "comissão pra quem
-  indicar", "como peço indicação", "meus clientes vêm de boca a boca", "vale a pena dar desconto
-  pra quem indica", ou /indicacao.
+  Programa de indicação: quem indica, o que ganha, rastreio, mensagens e custo
+  por cliente. Use quando disser "quero que cliente traga cliente", "indique e
+  ganhe", "afiliado".
 ---
 
 # /indicacao — Cliente que traz cliente

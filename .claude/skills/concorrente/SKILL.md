@@ -1,13 +1,9 @@
 ---
 name: concorrente
 description: >
-  Mapeia os concorrentes reais do negócio: o que oferecem, como cobram, como se apresentam, o que
-  os clientes reclamam deles nas avaliações, e onde está a brecha que o usuário pode ocupar.
-  Entrega o comparativo lado a lado e as três diferenças defensáveis: as que o concorrente não
-  copia amanhã.
-  Use quando o usuário disser "quem são meus concorrentes", "o que o fulano cobra",
-  "como eu me diferencio", "todo mundo faz igual", "por que escolher eu",
-  "analisa a concorrência", "tem muita gente fazendo isso", ou /concorrente.
+  Mapeia os concorrentes reais: oferta, preço, reclamação dos clientes e a
+  brecha pra ocupar. Use quando disser "quem são meus concorrentes", "como eu me
+  diferencio".
 ---
 
 # /concorrente — Onde está a brecha

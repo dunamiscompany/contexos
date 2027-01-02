@@ -1,16 +1,9 @@
 ---
 name: ensaiar
 description: >
-  Treina a conversa de venda ou de cobrança que vai acontecer amanhã: o assistente faz o
-  cliente sem facilitar, em 5 a 8 trocas, com o roteiro do /vender e as objeções do público
-  como base. O usuário pode pedir "pausa" pra receber uma dica. No fim, um script mede a
-  transcrição (implicação feita vs prevista, proporção de fala, preço antes do problema, cada
-  concessão contra o piso da oferta) e entrega três frases pra levar pra conversa real.
-  Use quando o usuário disser "finge que é meu cliente", "ensaia comigo", "tenho reunião de
-  venda amanhã", "quero treinar antes de ligar", "me testa nas objeções", "sempre travo
-  quando falam que tá caro", "simula a conversa", "preciso cobrar um cliente e não sei como
-  começar", "toda vez que eu falo o preço a pessoa desaparece", "quero ver onde eu erro na
-  venda", ou /ensaiar.
+  Faz o papel do cliente difícil na conversa de venda ou cobrança e mede onde
+  você trava. Use quando disser "finge que é meu cliente", "ensaia comigo",
+  "tenho reunião de venda amanhã".
 ---
 
 # /ensaiar — Treino antes da conversa real

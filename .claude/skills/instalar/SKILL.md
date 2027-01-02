@@ -1,10 +1,9 @@
 ---
 name: instalar
 description: >
-  Instalação inicial do Contex OS: entrevista o dono do negócio sobre empresa, canais de contato, tom de
-  voz, foco atual e identidade, preenche a memória e adapta o CLAUDE.md ao perfil. Use quando o usuário
-  acabou de clonar o repositório, ou disser "instalar", "rodar o instalar", "primeiro setup",
-  "configurar o sistema", "acabei de baixar", ou /instalar.
+  Primeira configuração do Contex OS: entrevista, memória do negócio e perfil de
+  pastas. Use quando acabou de clonar ou disser "instalar", "primeiro setup",
+  "configurar o sistema".
 ---
 
 # /instalar — Instalação inicial do Contex OS

@@ -1,10 +1,9 @@
 ---
 name: documento
 description: >
-  Produz material rico em PDF com qualidade editorial (e-book, apostila, guia, manual,
-  relatório), a partir de HTML print-first renderizado por Chrome headless. Capa, sumário, tipografia de leitura,
-  numeração e quebras controladas. Use quando o usuário pedir "e-book", "apostila", "guia em PDF",
-  "material pra baixar", "isca digital", "manual", "documento bonito", ou /documento.
+  E-book, apostila, guia ou relatório em PDF com capa, sumário e acabamento
+  editorial. Use quando disser "e-book", "apostila", "material pra baixar",
+  "isca digital".
 ---
 
 # /documento — Material rico em PDF

@@ -1,15 +1,9 @@
 ---
 name: prospeccao
 description: >
-  Monta a lista qualificada de quem ainda não é cliente: desenha o perfil ideal a partir dos
-  melhores clientes atuais e de `_memoria/publico.md`, diz onde achar (Google Maps, Instagram,
-  LinkedIn, associação, indicação, lista pública), pontua cada nome com critério de corte, e
-  escreve a abordagem fria por canal com três follow-ups e fim elegante. Entrega a planilha de
-  prospecção, as mensagens em variantes e a rotina semanal com meta calculada.
-  Use quando o usuário disser "preciso de cliente novo", "como eu acho cliente",
-  "quero prospectar", "mandar mensagem fria", "abordar empresa que não me conhece",
-  "lista de prospects", "quem eu deveria procurar", "tô sem cliente e ninguém me chama",
-  "quantos contatos por dia", ou /prospeccao.
+  Lista qualificada de quem ainda não é cliente e abordagem fria com follow-up e
+  meta semanal. Use quando disser "preciso de cliente novo", "quero prospectar",
+  "mensagem fria".
 ---
 
 # /prospeccao — Gerar a conversa

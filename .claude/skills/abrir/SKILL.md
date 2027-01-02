@@ -1,9 +1,8 @@
 ---
 name: abrir
 description: >
-  Abre uma sessão de trabalho carregando a memória do negócio (empresa, preferências, estratégia, identidade)
-  e devolve um resumo curto pro usuário, com o que ficou pendente da última sessão (inclusive o que o /pausar guardou). Use quando o usuário disser
-  "abrir", "começar o dia", "bom dia", "/abrir" ou no primeiro turno de uma sessão depois do /instalar.
+  Abre a sessão com a memória do negócio e o que ficou pendente da última pausa.
+  Use quando disser "bom dia", "abrir", "começar o dia", ou no primeiro turno.
 ---
 
 # /abrir — Abertura de sessão

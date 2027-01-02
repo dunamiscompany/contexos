@@ -1,15 +1,9 @@
 ---
 name: pro-labore
 description: >
-  Calcula quanto o dono tira da empresa por mês, separando pró-labore de distribuição de
-  lucro. Acha o pró-labore mínimo que segura a alíquota do Anexo III do Simples (Fator R de
-  28%), soma o que ele custa de INSS e de IRRF contra a economia de DAS, e diz quanto ainda
-  sai como lucro isento dentro da presunção. Cada tabela com lei, fonte e data.
-  Use quando o usuário disser "quanto eu tiro pra mim", "quanto de pró-labore eu coloco",
-  "meu contador falou em Fator R", "pago 15,5% de imposto e queria pagar 6%", "posso tirar
-  tudo como lucro", "é melhor pró-labore ou distribuição", "quanto eu posso retirar sem
-  pagar imposto", "tirar mais pró-labore ajuda na aposentadoria?", "nunca definimos quanto
-  cada sócio tira", "minha retirada tá certa?", ou /pro-labore.
+  Quanto o dono tira por mês: pró-labore mínimo do Fator R, INSS, IRRF e lucro
+  isento, com fonte. Use quando disser "quanto eu tiro pra mim", "Fator R",
+  "pró-labore".
 ---
 
 # /pro-labore — Quanto o dono tira

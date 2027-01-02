@@ -1,15 +1,9 @@
 ---
 name: estoque
 description: >
-  Diz o que comprar essa semana e o que está parado na prateleira, a partir do relatório de
-  vendas do PDV e do saldo de cada item: média diária, ponto de pedido, em quantos dias cada
-  produto acaba, quanto dinheiro está preso no encalhe e a curva ABC. O item novo, o sazonal e
-  o de pedido único saem da média cega e viram pergunta pro dono; perecível fica fora da conta.
-  Use quando o usuário disser "o que eu preciso comprar essa semana", "em quantos dias meu
-  estoque acaba", "quanto tempo dura meu estoque", "tem muito produto encalhado aqui",
-  "quanto dinheiro eu tenho parado em mercadoria", "sempre falta o que mais vende",
-  "comprei demais e ficou parado", "quais produtos vendem mais", "curva ABC",
-  "quanto pedir pro fornecedor", ou /estoque.
+  O que comprar essa semana e o que está encalhado, pelas vendas do PDV: ponto
+  de pedido e curva ABC. Use quando disser "o que eu preciso comprar", "tem
+  produto encalhado".
 ---
 
 # /estoque — O que comprar e o que está parado

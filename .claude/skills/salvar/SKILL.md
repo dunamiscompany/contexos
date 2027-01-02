@@ -1,9 +1,9 @@
 ---
 name: salvar
 description: >
-  Salva o trabalho do Contex OS no GitHub (commit + push). Na primeira vez configura o repositório
-  remoto. Use quando o usuário disser "salvar", "salva no github", "commit", "push", "/salvar"
-  ou pedir backup do trabalho.
+  Salva o trabalho no GitHub (commit e push) e configura o repositório na
+  primeira vez. Use quando disser "salvar", "salva no github", "commit", "push",
+  "backup".
 ---
 
 # /salvar — Salvar no GitHub

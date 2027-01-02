@@ -1,10 +1,9 @@
 ---
 name: proposta
 description: >
-  Monta proposta comercial em HTML com a identidade visual da marca, a partir de um briefing curto
-  (cliente, problema, escopo, investimento, prazo). Gera arquivo pronto pra enviar como link ou PDF.
-  Use quando o usuário pedir "proposta", "orçamento", "monta uma proposta pro cliente X",
-  "quanto cobrar por", "proposta comercial", ou /proposta.
+  Proposta comercial com a marca, em HTML pronto pra link ou PDF, a partir de um
+  briefing curto. Use quando disser "proposta", "orçamento", "monta uma proposta
+  pro cliente X".
 ---
 
 # /proposta — Proposta comercial em HTML

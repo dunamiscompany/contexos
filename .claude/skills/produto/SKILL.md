@@ -1,12 +1,9 @@
 ---
 name: produto
 description: >
-  Monta a página onde a pessoa compara e decide: produto, planos, cardápio, catálogo ou tabela
-  de preços, com seletor, preço, botão de compra antes da ficha técnica, parcelamento conforme
-  o CDC e comparação que não confunde.
-  Use quando o usuário disser "página do produto", "tabela de preços no site", "página de
-  planos", "comparar os planos", "página do cardápio", "catálogo no site", "quero uma página
-  tipo Apple", "onde o cliente escolhe", ou /produto.
+  Página onde o cliente compara e escolhe (produto, planos, cardápio, catálogo),
+  com preço e compra. Use quando disser "página do produto", "página de planos",
+  "catálogo no site".
 ---
 
 # /produto — A página onde a pessoa escolhe

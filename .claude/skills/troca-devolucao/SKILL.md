@@ -5,16 +5,9 @@ fontes: >
   Código Civil art. 132 — texto compilado no Planalto, conferido em 22/09/2026. Citação
   completa, artigo por artigo, em templates/juridico/troca-devolucao.md.
 description: >
-  Separa o que a loja é obrigada a aceitar do que ela escolhe oferecer: arrependimento de 7 dias
-  (só fora da loja), defeito (30 ou 90 dias, em qualquer canal, com 30 dias pra consertar) e troca
-  por gosto (só se foi prometida). Entrega o roteiro de resposta por caso, com a data-limite
-  calculada por comando, e a política de troca escrita na identidade da marca, pronta pra
-  publicar no site, na bio e na loja.
-  Use quando o usuário disser "sou obrigado a trocar?", "cliente quer devolver e o dinheiro de
-  volta", "comprou no site e se arrependeu", "veio com defeito, o que eu faço", "não serviu e quer
-  trocar", "quanto tempo tenho pra consertar", "preciso de uma política de troca", "o que eu
-  respondo no WhatsApp", "o cliente ameaçou Procon", "ganhou de presente e quer trocar",
-  ou /troca-devolucao.
+  Separa a troca que o CDC obriga da que é escolha da loja, com prazo calculado
+  e política pronta. Use quando disser "sou obrigado a trocar?", "veio com
+  defeito", "política de troca".
 ---
 
 # /troca-devolucao — O que a lei obriga, o que a loja escolhe

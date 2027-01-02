@@ -1,15 +1,9 @@
 ---
 name: rotina
 description: >
-  Cria e mantém o trabalho recorrente do sistema: revisão da semana toda sexta, leitura de
-  ads toda segunda, lembrete do calendário de conteúdo, tarefas vencidas, fechamento do caixa
-  no dia 1, pedido de depoimento dias depois da entrega. Cada rotina tem nome, quando, o que
-  roda, onde entrega e como desligar, registrada em `rotinas.md`. Agenda no cliente de IA
-  quando ele tem rotinas; sem agendamento, a abertura da sessão avisa o que venceu.
-  Use quando o usuário disser "toda sexta quero a revisão", "me lembra toda segunda",
-  "faz isso automático", "quero que rode sozinho", "agenda isso pra mim", "todo mês fecha
-  o caixa", "não quero ter que lembrar", "desliga essa rotina", "o que tá agendado",
-  "quais rotinas eu tenho", ou /rotina.
+  Tarefa recorrente (revisão de sexta, caixa do dia 1) registrada em rotinas.md,
+  com aviso do que venceu. Use quando disser "toda sexta quero", "me lembra toda
+  segunda", "agenda isso".
 ---
 
 # /rotina — Trabalho recorrente, agendado

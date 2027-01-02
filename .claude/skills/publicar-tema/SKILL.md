@@ -1,13 +1,9 @@
 ---
 name: publicar-tema
 description: >
-  Orquestra a criação completa de uma peça de conteúdo SEO + redes sociais a partir de um tema.
-  Pega um tema (manual ou da estratégia de conteúdo do SEO), escreve o artigo de blog completo,
-  gera o carrossel resumo via skill /carrossel, e produz as legendas pra Instagram, Facebook e
-  LinkedIn: tudo amarrado, com o carrossel apontando pro blog. Entrega tudo pronto pro usuário
-  revisar e postar na hora que quiser (blog fica em draft, nada é publicado automaticamente).
-  Use quando o usuário pedir "publicar tema", "gera o conteúdo do tema X", "transforma esse tema
-  em post", "cria o conteúdo completo", "quero postar sobre X", ou /publicar-tema.
+  De um tema, o pacote inteiro: artigo de blog, carrossel e legendas amarradas.
+  Use quando disser "publicar tema", "cria o conteúdo completo sobre X",
+  "transforma esse tema em post".
 
 
 ---

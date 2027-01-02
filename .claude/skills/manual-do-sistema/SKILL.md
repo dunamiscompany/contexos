@@ -1,15 +1,9 @@
 ---
 name: manual-do-sistema
 description: >
-  Escreve o dossiê de quem fica quando o desenvolvedor sai de cena: o manual do sistema em
-  português simples, dentro do repositório, com o "se X faça Y" de cada pane, a lista de
-  acessos pelo nome do cofre, o custo mensal somado e as datas de vencimento de domínio,
-  certificado, chave e plano. Mais um resumo de uma página pra imprimir e guardar na gaveta.
-  Use quando o usuário disser "e se o programador sumir", "meu dev saiu e eu não sei nada do
-  sistema", "quem mexe nisso quando você não está", "o site caiu e eu não sei o que fazer",
-  "quanto eu pago por mês nesse sistema", "quais contas estão no meu nome", "quando vence meu
-  domínio", "preciso documentar o sistema", "vou trocar de agência, o que eu peço", "manual do
-  sistema", ou /manual-do-sistema.
+  Manual do sistema pra quando o dev sair: se X faça Y, acessos, custo mensal e
+  vencimentos. Use quando disser "e se o programador sumir", "quando vence meu
+  domínio".
 ---
 
 # /manual-do-sistema — O dossiê de quem fica

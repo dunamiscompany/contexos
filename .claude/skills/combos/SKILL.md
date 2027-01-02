@@ -1,16 +1,9 @@
 ---
 name: combos
 description: >
-  Abre o CSV de pedidos com itens (PDV, iFood, Shopify), calcula o que sai junto no mesmo
-  pedido (coocorrência, suporte, confiança, lift), o ticket médio e os itens por pedido, e
-  propõe cinco combos com preço, margem conferida e o volume que cada um precisa vender pra
-  se pagar. Custo unitário é informado pelo dono: sem ele, a skill diz cedo o que falta em
-  vez de estimar margem.
-  Use quando o usuário disser "quais produtos saem juntos", "que combo eu faço com o que já
-  vendo", "o que vender junto com o quê", "meu ticket médio tá baixo", "como faço o cliente
-  levar mais coisa", "esse combo vale a pena", "tenho o relatório de vendas do mês, dá pra
-  tirar algo", "quero subir o valor do pedido sem aumentar preço", "que promoção eu faço com
-  o que já tenho", ou /combos.
+  Lê os pedidos, acha o que sai junto e monta combo com preço e margem
+  conferidos. Use quando disser "quais produtos saem juntos", "meu ticket médio
+  tá baixo", "que combo eu faço".
 ---
 
 # /combos — O que sai junto, e quanto sobra

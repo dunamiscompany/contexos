@@ -1,15 +1,9 @@
 ---
 name: comunicado
 description: >
-  Escreve o aviso difícil que exige ação de quem recebe: reajuste, mudança de regra, fechamento
-  por reforma, sistema novo, pedido de desculpa por falha. Entrega as três versões do mesmo fato
-  (equipe, cliente, redes), a FAQ das perguntas que vão chegar e o calendário de disparo, com o
-  prazo de aviso calculado por comando e as peças conferidas uma contra a outra.
-  Use quando o usuário disser "preciso avisar os clientes que vou aumentar o preço", "como eu
-  falo do reajuste sem perder cliente", "vou fechar pra reforma, como aviso", "mudei a regra de
-  cancelamento e preciso comunicar", "preciso mandar um aviso difícil", "como peço desculpa pro
-  cliente pela falha", "vou mudar o sistema de agendamento, como explico", "tenho que avisar a
-  equipe e o cliente da mesma mudança", "escreve um comunicado", ou /comunicado.
+  Aviso difícil (reajuste, regra nova, fechamento, desculpa) em versões pra
+  equipe, cliente e redes. Use quando disser "vou aumentar o preço, como aviso",
+  "escreve um comunicado".
 ---
 
 # /comunicado — O aviso difícil

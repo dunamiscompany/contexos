@@ -1,11 +1,9 @@
 ---
 name: pesquisa
 description: >
-  Monta um dossiê de pesquisa real sobre um tema, com números datados e fonte, citações literais de
-  como o público fala, consenso vs controvérsia e o que ninguém está dizendo. É o insumo que faz
-  conteúdo, proposta e anúncio saírem sólidos em vez de genéricos. Use quando o usuário pedir
-  "pesquisa sobre X", "levanta dados de", "o que se sabe sobre", "quero embasar", "buscar
-  referências", "estudar esse tema", ou /pesquisa.
+  Dossiê de pesquisa com números datados, fonte e o jeito que o público fala.
+  Use quando disser "pesquisa sobre X", "levanta dados de", "quero embasar",
+  "buscar referências".
 
 
 ---

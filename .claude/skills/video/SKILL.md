@@ -1,11 +1,9 @@
 ---
 name: video
 description: >
-  Escreve roteiro de vídeo curto vertical pra Reels, TikTok e Shorts: gancho nos primeiros
-  segundos, fala cronometrada, indicação de corte e do que aparece na tela, legenda e CTA.
-  Entrega o roteiro em cena a cena, pronto pra gravar no celular, com a legenda do post junto.
-  Use quando o usuário disser "roteiro de vídeo", "reels", "tiktok", "shorts", "vídeo pro
-  instagram", "o que eu falo no vídeo", "não sei o que gravar", "vídeo curto", ou /video.
+  Roteiro de vídeo curto vertical (Reels, TikTok, Shorts) cena a cena, com
+  gancho e legenda. Use quando disser "roteiro de vídeo", "reels", "o que eu
+  falo no vídeo".
 ---
 
 # /video — Roteiro de vídeo curto

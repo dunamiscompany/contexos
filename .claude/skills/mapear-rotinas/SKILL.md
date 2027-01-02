@@ -1,10 +1,9 @@
 ---
 name: mapear-rotinas
 description: >
-  Mapeia tarefas repetitivas que o usuário faz no dia a dia e gera skills personalizadas pra
-  automatizá-las. Faz uma entrevista curta sobre o que o usuário repete toda semana, propõe
-  skills concretas e cria as aprovadas em `.claude/skills/`. Use quando o usuário pedir
-  "/mapear-rotinas", "criar skills personalizadas", "automatizar minhas tarefas" ou "o que dá pra automatizar".
+  Entrevista sobre o que se repete toda semana e cria skills personalizadas pra
+  isso. Use quando disser "o que dá pra automatizar", "criar skills
+  personalizadas".
 ---
 
 # /mapear-rotinas — Mapeamento de tarefas repetitivas em skills
@@ -64,13 +63,14 @@ Skill que nunca é chamada é trabalho perdido. O que decide isso:
 **A `description` é o gatilho, não o resumo.** Ela precisa conter as palavras que o usuário realmente digita: inclusive as erradas e as coloquiais. Comparar:
 
 - Fraco: `"Gera relatório de performance de mídia."`
-- Forte: `"Gera o relatório semanal pro cliente. Use quando o usuário disser 'relatório do cliente', 'fechar o mês do X', 'como foi a campanha', 'preciso mandar os números', ou /relatorio-cliente."`
+- Forte: `"Relatório semanal pro cliente, com os números e o que vem. Use quando disser 'relatório do cliente', 'fechar o mês do X', 'preciso mandar os números'."`
 
 Regras da description:
-- Começar com o que a skill **faz**, em uma frase
-- Depois "Use quando o usuário disser..." com 4-8 gatilhos reais, entre aspas
+- Começar com o que a skill **faz**, em uma frase: é o pedaço que sobra quando a lista vem cortada
+- Depois "Use quando disser..." com 2 a 4 gatilhos reais, entre aspas
+- Até 200 caracteres no total. A lista de skills entra em toda conversa com orçamento fixo, e descrição comprida tira a descrição de outra skill
 - Incluir o jeito que ele fala, não o nome técnico
-- Se existe skill parecida, dizer a diferença dentro da própria description ("pra X, veja /outra") — é o que evita duas skills disputando o mesmo pedido
+- Se existe skill parecida, dizer a diferença em poucas palavras ("Várias páginas é /site"), que é o que evita duas skills disputando o mesmo pedido
 
 **Corpo da skill:**
 - Dependências no topo: que arquivo ela lê, onde salva
@@ -80,7 +80,7 @@ Regras da description:
 
 **Um teste, na mesma sessão.** Rodar a skill com um caso real do usuário antes de considerar pronta. Skill que nunca rodou tem passo faltando: sempre.
 
-**Depois do teste, ajustar a description** com as palavras que ele usou de verdade ao pedir. Esse é o ajuste que mais aumenta a chance de a skill ser encontrada depois.
+**Depois do teste, ajustar a description** com as palavras que ele usou de verdade ao pedir, trocando um gatilho fraco em vez de somar mais um. Esse é o ajuste que mais aumenta a chance de a skill ser encontrada depois.
 
 ### Passo 5 — Resumo
 

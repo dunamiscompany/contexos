@@ -1,10 +1,9 @@
 ---
 name: biblioteca
 description: >
-  Mantém o índice dos ativos reutilizáveis do negócio em `biblioteca.md`: fotos, depoimentos, dados
-  com fonte, cases, copy que funcionou, arquivos de marca. Serve pra reaproveitar em vez de recriar.
-  Use quando o usuário disser "onde está aquela foto", "tenho um depoimento de", "cadastrar
-  material", "biblioteca", "que dados eu já tenho", "aquele texto que funcionou", ou /biblioteca.
+  Índice de fotos, depoimentos, dados com fonte e copy que funcionou, pra
+  reaproveitar. Use quando disser "onde está aquela foto", "tenho um
+  depoimento", "cadastrar material".
 ---
 
 # /biblioteca — Índice de ativos reutilizáveis

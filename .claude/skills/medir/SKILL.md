@@ -1,15 +1,9 @@
 ---
 name: medir
 description: >
-  Instala e lê o rastreamento do negócio: GA4 com os eventos que valem dinheiro (clique no
-  WhatsApp, formulário, compra), pixel da Meta quando há anúncio, UTM em todo link publicado
-  (gerado por comando), rastreio do que não é digital ("como você chegou até a gente") e a
-  leitura mensal a partir de CSV do GA4, da Meta ou da planilha: de onde veio cada cliente,
-  quanto custou por canal, o que cortar.
-  Use quando o usuário disser "de onde vem meu cliente", "não sei o que está funcionando",
-  "instalar o Google Analytics", "como coloco o pixel", "link com UTM", "quanto custa cada
-  cliente", "vale a pena continuar no Instagram", "o que está trazendo gente", "quero medir
-  o site", "ninguém sabe dizer de onde veio", ou /medir.
+  Instala GA4, pixel e UTM e lê de onde vem cada cliente e quanto custou por
+  canal. Use quando disser "de onde vem meu cliente", "instalar o Analytics",
+  "link com UTM".
 ---
 
 # /medir — De onde vem meu cliente

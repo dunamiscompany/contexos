@@ -1,16 +1,9 @@
 ---
 name: procedimento
 description: >
-  Tira da cabeça do dono um processo que só ele sabe fazer (abrir a loja, atender reclamação,
-  fechar pedido, fechar o caixa) e escreve a folha que outra pessoa segue sem ligar a cada
-  cinco minutos: quem faz cada passo, como ela sabe que ficou pronto, o que precisa ter em
-  mãos (acesso, senha, ferramenta) e a tabela de quando parar e chamar o dono. Uma folha por
-  tarefa, em markdown e em Word, conferida por comando.
-  Use quando o usuário disser "contratei alguém e preciso ensinar", "vou tirar férias e a
-  loja não funciona sem mim", "como eu passo isso pra atendente", "escreve o passo a passo
-  de abrir a loja", "toda hora me ligam perguntando", "quero delegar isso", "faz um POP",
-  "documenta como eu faço", "o que a pessoa nova precisa saber", "manual pra funcionário",
-  ou /procedimento.
+  Tira da cabeça do dono um processo e escreve a folha que outra pessoa segue
+  sozinha. Use quando disser "contratei alguém e preciso ensinar", "faz um POP",
+  "quero delegar isso".
 ---
 
 # /procedimento — Passar adiante o que só você sabe fazer

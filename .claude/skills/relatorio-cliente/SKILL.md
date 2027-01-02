@@ -1,16 +1,9 @@
 ---
 name: relatorio-cliente
 description: >
-  Fecha o mês de um cliente de agência ou freelancer num relatório que o dono lê em dois
-  minutos: os números do mês contra o anterior (calculados por script, cada um com o
-  arquivo de origem), as cinco frases em português de dono (o que foi feito, o que mudou,
-  por quê, o que vem, o que precisa de você), as peças produzidas anexadas, a lista do que
-  ele precisa aprovar e o e-mail de envio. Sai em HTML e PDF com a marca do cliente e a
-  da agência. O que não foi medido sai escrito "não medido", nunca estimado.
-  Use quando o usuário disser "relatório do cliente", "fechar o mês do cliente X", "preciso
-  mandar o relatório mensal", "o cliente quer saber o que a gente fez", "como foi o mês da
-  padaria", "relatório de resultados pro cliente", "prestação de contas do mês", "o que eu
-  mostro pro cliente", "relatório pra segurar o contrato", ou /relatorio-cliente.
+  Relatório mensal pro cliente da agência: números com a origem, o que foi feito
+  e o que vem. Use quando disser "relatório do cliente", "fechar o mês do
+  cliente X".
 ---
 
 # /relatorio-cliente — O mês do cliente em uma página

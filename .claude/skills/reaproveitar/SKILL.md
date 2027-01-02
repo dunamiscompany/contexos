@@ -1,10 +1,9 @@
 ---
 name: reaproveitar
 description: >
-  Transforma um conteúdo que já existe (artigo, transcrição de vídeo ou live, post que performou,
-  material em PDF, reunião gravada) em várias peças novas em formatos diferentes. Use quando o
-  usuário disser "reaproveitar", "transformar esse vídeo em post", "já tenho esse conteúdo",
-  "repostar de outra forma", "esse artigo pode virar carrossel", ou /reaproveitar.
+  Transforma conteúdo que já existe (artigo, vídeo, live, PDF, reunião) em peças
+  novas. Use quando disser "reaproveitar", "transformar esse vídeo em post", "já
+  tenho esse conteúdo".
 ---
 
 # /reaproveitar — Uma peça, cinco saídas

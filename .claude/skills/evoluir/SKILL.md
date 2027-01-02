@@ -1,18 +1,9 @@
 ---
 name: evoluir
 description: >
-  Decide o que fazer com um sistema que já está no ar e tem gente usando: mede no banco quais
-  funcionalidades viraram uso de verdade, confere se a métrica prometida em cada entrega se
-  cumpriu, monta a próxima leva com no máximo duas ou três frentes, e diz o que desligar. Soma
-  também o custo humano do mês, que é o que mata sistema de negócio pequeno antes do mercado.
-  Use quando o usuário disser "o sistema já está no ar, e agora", "ninguém usa o que eu fiz",
-  "fiz a funcionalidade e não mudou nada", "meu sistema tá cheio de coisa que ninguém usa",
-  "vale a pena continuar investindo nesse sistema", "posso desligar essa parte", "meus
-  usuários somem e não reclamam", "passo o dia respondendo dúvida do sistema", "o sistema
-  parou de crescer", "o que eu construo agora", ou /evoluir.
-  Fronteira com as vizinhas: definir o que construir antes de existir é /escopo; qualidade do
-  código que já existe é /revisar-codigo; rede de teste é /testar; o dinheiro do negócio como
-  um todo é /caixa; o que fazer quando o sistema caiu é o incidente, dentro do /backend.
+  Sistema já no ar: mede o que tem uso, o que desligar e a próxima leva de até
+  três frentes. Use quando disser "ninguém usa o que eu fiz", "o sistema tá no
+  ar, e agora".
 ---
 
 # /evoluir — O sistema está no ar, e agora?

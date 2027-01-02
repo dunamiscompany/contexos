@@ -5,16 +5,9 @@ fontes: >
   compilado no Planalto, conferido em 22/09/2026. Citação completa, artigo por artigo, em
   templates/juridico/ordem-de-servico.md.
 description: >
-  Monta a ordem de serviço do atendimento técnico (assistência, oficina, refrigeração,
-  elétrica, informática): equipamento com marca, modelo e série, estado na entrada com foto,
-  defeito relatado separado do diagnóstico, orçamento discriminado com validade e aprovação
-  por escrito, prazo, garantia e assinatura na entrada e na saída. Numera em sequência,
-  soma por comando e controla o status de cada OS num índice.
-  Use quando o usuário disser "preciso de uma ordem de serviço", "modelo de OS", "o cliente
-  trouxe o aparelho", "como faço orçamento de conserto", "ele disse que eu risquei o
-  aparelho", "não autorizei esse serviço", "quanto tempo vale meu orçamento", "quais OS
-  estão abertas", "o cliente sumiu e o aparelho tá aqui", "quero um bloco pra preencher no
-  balcão", ou /ordem-servico.
+  Ordem de serviço de assistência técnica: entrada com foto, diagnóstico,
+  orçamento aprovado, garantia. Use quando disser "ordem de serviço", "o cliente
+  trouxe o aparelho".
 ---
 
 # /ordem-servico — A OS do atendimento técnico
