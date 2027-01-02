@@ -29,7 +29,7 @@ Abre o Claude Code ou o Codex na pasta do teu negócio (vazia, com o nome dele,
 ex: `varefy`) e cola:
 
 ```
-Clona o conteúdo de https://github.com/vertsystems/contexos.git direto nesta
+Clona o conteúdo de https://github.com/dunamiscompany/contexos.git direto nesta
 pasta (sem criar subpasta) e começa a instalação do Contex OS.
 ```
 
@@ -39,13 +39,13 @@ entrevista de setup. Você só responde.
 ### Pelo terminal (mais previsível)
 
 ```
-git clone https://github.com/vertsystems/contexos.git varefy
+git clone https://github.com/dunamiscompany/contexos.git varefy
 cd varefy
 code .
 ```
 
 Troca `varefy` pelo nome do teu negócio. Se a pasta já existe (e está vazia),
-entra nela e roda `git clone https://github.com/vertsystems/contexos.git .` (o
+entra nela e roda `git clone https://github.com/dunamiscompany/contexos.git .` (o
 ponto no final clona pra dentro dela).
 
 Na janela do VS Code que abrir: terminal integrado → `claude` ou `codex` → diz

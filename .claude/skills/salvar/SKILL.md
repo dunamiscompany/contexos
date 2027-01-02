@@ -22,7 +22,7 @@ Tudo que é trabalho dele (memória, marca, conteúdo, propostas, materiais), ma
 git remote rename origin contexos 2>/dev/null
 ```
 
-**Nunca dar push no repositório do Contex OS.** Se o remote de destino contiver `vertsystems/contexos`, parar e avisar: o trabalho dele iria parar no repositório do produto.
+**Nunca dar push no repositório do Contex OS.** Se o remote de destino for o do produto (`dunamiscompany/contexos`, ou o endereço de qualquer repositório chamado `contexos`), parar e avisar: o trabalho dele iria parar no repositório do produto.
 
 ## Checagem de segurança (sempre, antes de qualquer commit)
 
@@ -51,7 +51,7 @@ Três situações:
 | O que aparece | O que fazer |
 |---|---|
 | Nenhum `origin`, só `contexos` | É a primeira vez — seguir o fluxo abaixo pra criar o repositório dele |
-| `origin` apontando pra `vertsystems/contexos` | O `/instalar` não renomeou. Rodar `git remote rename origin contexos` **antes** de qualquer coisa, e então seguir o fluxo abaixo |
+| `origin` apontando pro produto (`dunamiscompany/contexos`, ou outro repositório chamado `contexos`) | O `/instalar` não renomeou. Rodar `git remote rename origin contexos` **antes** de qualquer coisa, e então seguir o fluxo abaixo |
 | `origin` dele (outro endereço) | Já está configurado — pular pro "Commits seguintes" |
 
 Se for a primeira vez:
@@ -95,5 +95,5 @@ Se for a primeira vez:
 - Se o push falhar por divergência (alguém comitou no remoto), avisar o usuário e oferecer `git pull --rebase` antes de tentar de novo
 - Se o usuário ainda não tiver `git` configurado (`user.name` / `user.email`), perguntar e configurar com `git config --global` na primeira vez
 - Não comitar `node_modules/` nem PNG duplicado gerado por render — o `.gitignore` já cobre, mas conferir se o repo não ficou pesado (>100 MB avisar)
-- **Nunca dar push no repositório do produto** (`vertsystems/contexos`). O `origin` é o repositório dele
+- **Nunca dar push no repositório do produto** (`dunamiscompany/contexos`). O `origin` é o repositório dele
 - Se o usuário perguntar como atualizar o Contex OS, mandar pro `/atualizar-sistema` — não é assunto de `/salvar`

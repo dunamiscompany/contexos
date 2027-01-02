@@ -38,10 +38,13 @@ de origem, nada do trabalho dele muda):
 
 ```bash
 git remote get-url viperos >/dev/null 2>&1 && git remote rename viperos contexos
-git remote set-url contexos https://github.com/vertsystems/contexos.git
+git remote set-url contexos https://github.com/dunamiscompany/contexos.git
 ```
 
-O GitHub redireciona o endereço antigo por um tempo, mas não pra sempre.
+A conta do produto no GitHub é a `dunamiscompany` (o nome mudou em 01/01/2027, e o ViperOS virou
+Contex OS antes disso). O GitHub redireciona endereço antigo por um tempo, mas não pra sempre:
+se alguém registrar o nome antigo, o redirecionamento acaba e o endereço passa a ser de outra
+pessoa. Por isso a linha acima roda em toda atualização.
 
 ```bash
 git fetch contexos main
@@ -95,7 +98,7 @@ pro Passo 2.
 Se ele não clonou (baixou o zip), baixar a versão nova numa pasta temporária:
 
 ```bash
-curl -L https://github.com/vertsystems/contexos/archive/refs/heads/main.tar.gz -o /tmp/contexos.tgz
+curl -L https://github.com/dunamiscompany/contexos/archive/refs/heads/main.tar.gz -o /tmp/contexos.tgz
 mkdir -p /tmp/contexos-novo && tar -xzf /tmp/contexos.tgz -C /tmp/contexos-novo --strip-components=1
 node scripts/atualizar.js plano /tmp/contexos-novo
 node scripts/atualizar.js aplicar /tmp/contexos-novo
