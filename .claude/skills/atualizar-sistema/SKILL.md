@@ -41,8 +41,8 @@ git remote get-url viperos >/dev/null 2>&1 && git remote rename viperos contexos
 git remote set-url contexos https://github.com/dunamiscompany/contexos.git
 ```
 
-A conta do produto mudou de nome (`vertsystems` virou `dunamiscompany`), e o ViperOS virou
-Contex OS antes disso. O GitHub redireciona o endereço antigo por um tempo, mas não pra sempre:
+A conta do produto no GitHub é a `dunamiscompany` (o nome mudou em 01/01/2027, e o ViperOS virou
+Contex OS antes disso). O GitHub redireciona endereço antigo por um tempo, mas não pra sempre:
 se alguém registrar o nome antigo, o redirecionamento acaba e o endereço passa a ser de outra
 pessoa. Por isso a linha acima roda em toda atualização.
 
